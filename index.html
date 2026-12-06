@@ -40,6 +40,14 @@
       <canvas class="ink-canvas" hidden aria-hidden="true"></canvas>
       <div class="ink-fallback" aria-hidden="true">凡<span>人</span>ズ</div>
     </div>
+    <div class="doodles" aria-hidden="true">
+      <span class="doodle" style="left:27%;top:28%"><svg viewBox="0 0 46 46"><path d="M23 3 l5 13 l14 1 l-11 9 l4 14 l-12 -8 l-12 8 l4 -14 l-11 -9 l14 -1 z" fill="#d9531e" stroke="#3a2e24" stroke-width="2" stroke-linejoin="round"/></svg></span>
+      <span class="doodle" style="left:63%;top:9%"><svg viewBox="0 0 46 46"><path d="M23 23 m0 -2 a2 2 0 1 1 -2 3 a5 5 0 1 1 7 -6 a9 9 0 1 1 -12 11 a13 13 0 1 1 18 -15" fill="none" stroke="#3a2e24" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+      <span class="doodle" style="left:91%;top:35%"><svg viewBox="0 0 46 46"><path d="M26 2 L10 26 L22 26 L18 44 L36 18 L24 18 Z" fill="#d8a73c" stroke="#3a2e24" stroke-width="2" stroke-linejoin="round"/></svg></span>
+      <span class="doodle" style="left:3%;top:42%"><svg viewBox="0 0 46 46"><path d="M4 30 C 12 10, 22 40, 30 18 S 40 12, 44 16 M36 10 L44 16 L38 23" fill="none" stroke="#6d8fa3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="doodle" style="left:37%;top:77%"><svg viewBox="0 0 46 46"><path d="M23 6 l3 14 l14 3 l-14 3 l-3 14 l-3 -14 l-14 -3 l14 -3 z" fill="#f2b38f" stroke="#3a2e24" stroke-width="2" stroke-linejoin="round"/></svg></span>
+      <span class="doodle" style="left:56%;top:70%"><svg viewBox="0 0 46 46"><path d="M4 22 L42 6 L30 40 L22 26 Z M22 26 L42 6" fill="#faf6ee" stroke="#3a2e24" stroke-width="2" stroke-linejoin="round"/></svg></span>
+    </div>
     <div class="stickies" aria-hidden="true">
       <div class="sticky" style="left:7%;top:19%;--r:-6deg">アイデアソン<small>12月20日（日）</small></div>
       <div class="sticky white" style="left:44%;top:13%;--r:-2deg">参加無料</div>
@@ -54,9 +62,8 @@
     </div>
     <a class="cover-count" href="./ideathon/" data-countdown>
       <span class="cc-days">14</span>
-      <span class="cc-text"><b>日後、アイデアソン</b>12月20日（日）／申込は前日まで</span>
+      <span class="cc-text"><b>日後、アイデアソン</b>12月20日（日）13:00 スタート<span class="cc-clock"></span></span>
     </a>
-    <p class="cover-hint" aria-hidden="true">drag ／ tap ／ scroll</p>
   </section>
 
   <div class="marquee" aria-hidden="true">
@@ -73,10 +80,9 @@
         <span class="label">Next Event</span>
         <h2 id="next-title">次は、12月20日。</h2>
       </div>
-      <article class="ticket rv" style="margin-top:40px">
+      <article class="ticket rv tilt-card" style="margin-top:40px">
         <figure class="ticket-photo">
           <img src="./assets/photos/aoshima.webp" width="1680" height="934" alt="空から見た青島と鬼の洗濯板" loading="lazy">
-          <figcaption>青島（宮崎市）写真：松岡明芳 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
         </figure>
         <div class="ticket-main">
           <span class="label">Miyazaki AI Ideathon</span>
@@ -112,159 +118,21 @@
         </div>
         <div class="prose rv">
           <p>Bonjins（凡人ズ）は、宮崎の学生でつくった団体です。地元の企業からお題をもらって、案を考えて、発表して、ときどきアプリまで作ります。</p>
-          <p>すごい人だけが集まる場所にはしません。「ちょっと気になる」くらいで来た人が、帰りに「次は何やる？」と言っている。そういう場をつくっています。</p>
+          <p>すごい人だけが集まる場所にはしません。「ちょっと気になる」くらいで来た人が、帰りに<span class="mark">「次は何やる？」</span>と言っている。そういう場をつくっています。</p>
         </div>
       </div>
 
-      <figure class="scene" aria-label="机を囲んで、学生たちがホワイトボードの付箋を見ながら話し合っているイラスト">
-        <svg viewBox="0 0 900 520" style="overflow:hidden" aria-hidden="true">
-          <defs>
-            <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
-              <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/>
-              <feDisplacementMap in="SourceGraphic" scale="3.2"/>
-            </filter>
-          </defs>
-          <g filter="url(#rough)" stroke="#3a2e24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <!-- 床 -->
-            <path d="M0 452 L900 446 L900 520 L0 520 Z" fill="#e5d7bf" stroke="none"/>
-            <path d="M0 452 L900 446" fill="none"/>
-            <!-- 旗 -->
-            <path d="M10 18 Q 450 70 890 22" fill="none" stroke-width="1.6"/>
-            <g stroke-width="1.6">
-              <path d="M60 25 L92 30 L72 58 Z" fill="#d9531e"/>
-              <path d="M150 34 L182 38 L163 66 Z" fill="#d8a73c"/>
-              <path d="M240 40 L272 43 L254 72 Z" fill="#6f7d4e"/>
-              <path d="M330 44 L362 45 L345 75 Z" fill="#6d8fa3"/>
-              <path d="M420 45 L452 45 L436 76 Z" fill="#d9531e"/>
-              <path d="M510 45 L542 44 L527 75 Z" fill="#d8a73c"/>
-              <path d="M600 42 L632 40 L618 71 Z" fill="#6f7d4e"/>
-              <path d="M690 37 L722 34 L709 64 Z" fill="#6d8fa3"/>
-              <path d="M780 30 L812 26 L800 56 Z" fill="#d9531e"/>
-            </g>
-            <!-- ホワイトボード -->
-            <rect x="52" y="86" width="330" height="196" rx="4" fill="#fbf8f1"/>
-            <path d="M60 290 L374 290" stroke-width="5"/>
-            <path d="M120 290 L110 444 M314 290 L324 444" stroke-width="3"/>
-            <g stroke-width="1.6">
-              <rect x="66" y="100" width="62" height="48" fill="#f7e49a" transform="rotate(-4 97 124)"/>
-              <rect x="140" y="98" width="62" height="48" fill="#f4c4b0" transform="rotate(3 171 122)"/>
-              <rect x="214" y="102" width="74" height="48" fill="#d6dfb5" transform="rotate(-2 251 126)"/>
-              <rect x="298" y="98" width="74" height="48" fill="#c9dbe0" transform="rotate(4 335 122)"/>
-            </g>
-            <g font-family="Klee One, sans-serif" font-weight="600" font-size="16" fill="#3a2e24" stroke="none" text-anchor="middle">
-              <text x="97" y="130" transform="rotate(-4 97 124)">交通</text>
-              <text x="171" y="128" transform="rotate(3 171 122)">観光</text>
-              <text x="251" y="131" transform="rotate(-2 251 126)" font-size="15">大学生活</text>
-              <text x="335" y="128" transform="rotate(4 335 122)" font-size="15">人手不足</text>
-              <text x="300" y="203" fill="#d9531e" font-size="18">アプリ？</text>
-            </g>
-            <ellipse cx="300" cy="197" rx="54" ry="24" fill="none" stroke="#d9531e" stroke-width="2"/>
-            <path d="M252 154 C 262 168, 262 172, 270 178 M262 176 L271 179 L270 170" fill="none" stroke-width="1.8"/>
-            <path d="M98 154 C 120 196, 190 204, 242 200" fill="none" stroke-width="1.6" stroke-dasharray="4 5"/>
-            <path d="M172 152 C 186 176, 210 186, 244 190" fill="none" stroke-width="1.6" stroke-dasharray="4 5"/>
-            <!-- 窓とヤシの木 -->
-            <rect x="560" y="80" width="286" height="196" rx="3" fill="#dfe7e3"/>
-            <path d="M560 226 L846 226 L846 276 L560 276 Z" fill="#a9c2c4" stroke="none"/>
-            <circle cx="796" cy="122" r="20" fill="#f2b38f" stroke="none"/>
-            <g class="palm">
-              <path d="M650 276 C 652 230, 660 190, 668 150" fill="none" stroke="#8c5e3c" stroke-width="9"/>
-              <path d="M668 150 C 640 130, 612 138, 598 158 C 626 146, 646 148, 668 152 Z" fill="#6f7d4e" stroke-width="1.8"/>
-              <path d="M668 150 C 690 124, 724 128, 740 148 C 712 140, 690 144, 668 152 Z" fill="#6f7d4e" stroke-width="1.8"/>
-              <path d="M668 150 C 650 118, 660 100, 676 94 C 670 114, 672 130, 670 150 Z" fill="#6f7d4e" stroke-width="1.8"/>
-              <path d="M668 150 C 700 150, 718 168, 720 186 C 704 170, 688 162, 668 154 Z" fill="#6f7d4e" stroke-width="1.8"/>
-            </g>
-            <path d="M703 80 L703 276 M560 178 L846 178" fill="none" stroke-width="3"/>
-            <rect x="560" y="80" width="286" height="196" rx="3" fill="none" stroke-width="4"/>
-            <!-- 観葉植物 -->
-            <path d="M846 444 L832 392 L888 392 L874 444 Z" fill="#c8805a"/>
-            <path d="M860 392 C 840 360, 846 330, 858 318 M860 392 C 870 350, 890 340, 896 336 M860 392 C 852 370, 828 362, 818 364" fill="none" stroke="#6f7d4e" stroke-width="5"/>
-
-            <!-- 1：手を挙げる人 -->
-            <g class="pp">
-              <path d="M164 372 C 162 340 172 318 200 316 C 228 318 238 340 236 372 Z" fill="#d8a73c"/>
-              <g class="arm-wave"><path d="M226 330 C 240 304 244 280 246 254" fill="none" stroke-width="10" stroke="#d8a73c"/><path d="M226 330 C 240 304 244 280 246 254" fill="none" stroke-width="2.4"/><circle cx="247" cy="248" r="9" fill="#f6e2cb"/></g>
-              <circle cx="200" cy="290" r="24" fill="#f6e2cb"/>
-              <path d="M175 288 C 174 262 226 262 225 288 C 218 276 190 272 175 288 Z" fill="#3a2e24"/>
-              <circle cx="192" cy="292" r="2.2" fill="#3a2e24" stroke="none"/><circle cx="208" cy="292" r="2.2" fill="#3a2e24" stroke="none"/>
-              <path d="M193 301 Q 200 308 207 301 Z" fill="#3a2e24" stroke-width="1.6"/>
-              <circle cx="186" cy="299" r="4" fill="#f2b38f" stroke="none"/><circle cx="214" cy="299" r="4" fill="#f2b38f" stroke="none"/>
-            </g>
-            <!-- 2：ノートPCの人 -->
-            <g class="pp bob">
-              <path d="M284 372 C 282 340 292 318 320 316 C 348 318 358 340 356 372 Z" fill="#6d8fa3"/>
-              <circle cx="320" cy="290" r="24" fill="#f6e2cb"/>
-              <path d="M293 302 C 290 262 350 262 347 302 L 340 302 C 340 284 330 276 318 278 C 306 280 300 288 300 302 Z" fill="#54453a"/>
-              <circle cx="312" cy="294" r="2.2" fill="#3a2e24" stroke="none"/><circle cx="328" cy="294" r="2.2" fill="#3a2e24" stroke="none"/>
-              <path d="M315 303 Q 320 306 325 303" fill="none" stroke-width="1.8"/>
-            </g>
-            <!-- 3：ホワイトボードを指す人（立っている） -->
-            <g class="pp">
-              <path d="M432 372 C 430 300 440 252 470 250 C 500 252 510 300 508 372 Z" fill="#d9531e"/>
-              <path d="M446 268 C 430 250 410 236 392 222" fill="none" stroke-width="10" stroke="#d9531e"/>
-              <path d="M446 268 C 430 250 410 236 392 222" fill="none" stroke-width="2.4"/>
-              <circle cx="388" cy="219" r="8.5" fill="#f6e2cb"/>
-              <path d="M382 212 L372 200" stroke-width="5" stroke="#3a2e24"/>
-              <circle cx="470" cy="222" r="25" fill="#f6e2cb"/>
-              <path d="M444 222 C 442 194 498 192 496 222 C 488 206 470 204 458 210 C 452 212 446 216 444 222 Z" fill="#3a2e24"/>
-              <circle cx="485" cy="198" r="9" fill="#3a2e24"/>
-              <circle cx="462" cy="224" r="2.2" fill="#3a2e24" stroke="none"/><circle cx="478" cy="224" r="2.2" fill="#3a2e24" stroke="none"/>
-              <path d="M462 233 Q 470 241 478 233" fill="none" stroke-width="2"/>
-            </g>
-            <!-- 4：笑っている人 -->
-            <g class="pp bob d2">
-              <path d="M574 372 C 572 340 582 318 610 316 C 638 318 648 340 646 372 Z" fill="#6f7d4e"/>
-              <circle cx="610" cy="290" r="24" fill="#f6e2cb"/>
-              <path d="M585 290 C 580 258 640 258 635 290 L 630 282 L 622 286 L 616 278 L 606 284 L 598 278 L 590 286 Z" fill="#3a2e24"/>
-              <path d="M599 293 Q 603 288 607 293 M613 293 Q 617 288 621 293" fill="none" stroke-width="2"/>
-              <path d="M601 300 Q 610 314 619 300 Z" fill="#3a2e24" stroke-width="1.6"/>
-              <circle cx="595" cy="300" r="4" fill="#f2b38f" stroke="none"/><circle cx="625" cy="300" r="4" fill="#f2b38f" stroke="none"/>
-            </g>
-            <!-- 5：コーヒーの人 -->
-            <g class="pp bob d3">
-              <path d="M699 372 C 697 340 707 318 735 316 C 763 318 773 340 771 372 Z" fill="#b9868a"/>
-              <circle cx="735" cy="290" r="24" fill="#f6e2cb"/>
-              <path d="M708 304 C 700 260 770 260 762 304 C 760 290 756 280 748 276 C 736 284 720 282 714 278 C 710 286 708 294 708 304 Z" fill="#8c5e3c"/>
-              <circle cx="727" cy="293" r="2.2" fill="#3a2e24" stroke="none"/><circle cx="743" cy="293" r="2.2" fill="#3a2e24" stroke="none"/>
-              <path d="M729 302 Q 735 306 741 302" fill="none" stroke-width="1.8"/>
-              <path d="M760 336 C 774 334 780 340 778 352" fill="none" stroke-width="9" stroke="#b9868a"/>
-            </g>
-
-            <!-- 机 -->
-            <path d="M126 372 L796 372 L828 398 L94 398 Z" fill="#c89a6c"/>
-            <path d="M94 398 L828 398 L828 412 L94 412 Z" fill="#a87a4f"/>
-            <path d="M126 412 L126 470 M796 412 L796 470" stroke-width="7" stroke="#8c6a48"/>
-            <!-- 机の上 -->
-            <g class="typing"><circle cx="292" cy="370" r="6" fill="#f6e2cb"/><circle cx="348" cy="370" r="6" fill="#f6e2cb"/></g>
-            <rect x="284" y="330" width="72" height="44" rx="4" fill="#cfc6b8"/>
-            <circle cx="320" cy="350" r="9" fill="#d9531e" stroke-width="1.4"/>
-            <text x="320" y="355" font-family="Shippori Mincho, serif" font-weight="800" font-size="12" fill="#faf6ee" stroke="none" text-anchor="middle">凡</text>
-            <rect x="574" y="330" width="72" height="44" rx="4" fill="#cfc6b8"/>
-            <rect x="584" y="338" width="16" height="12" rx="2" fill="#6d8fa3" stroke-width="1.2" transform="rotate(-8 592 344)"/>
-            <circle cx="628" cy="358" r="7" fill="#d8a73c" stroke-width="1.2"/>
-            <rect x="170" y="378" width="40" height="14" fill="#f7e49a" stroke-width="1.4" transform="rotate(-6 190 385)"/>
-            <path d="M216 386 L246 380" stroke-width="3" stroke="#d9531e"/>
-            <rect x="420" y="378" width="56" height="14" fill="#faf6ee" stroke-width="1.4" transform="rotate(3 448 385)"/>
-            <path d="M764 350 L768 382 L786 382 L790 350 Z" fill="#faf6ee"/>
-            <path d="M790 358 C 798 358 798 372 789 372" fill="none" stroke-width="2"/>
-            <g class="steam" fill="none" stroke-width="1.6"><path d="M772 342 C 768 334 776 330 772 322"/><path d="M782 342 C 778 334 786 330 782 322"/></g>
-
-            <!-- 手前で聞いている人（後ろ姿） -->
-            <g class="pp">
-              <path d="M366 540 C 364 476 378 446 410 444 C 442 446 456 476 454 540 Z" fill="#54453a"/>
-              <circle cx="384" cy="420" r="6" fill="#f6e2cb"/><circle cx="436" cy="420" r="6" fill="#f6e2cb"/>
-              <circle cx="410" cy="416" r="27" fill="#3a2e24"/>
-            </g>
-          </g>
-        </svg>
-        <p class="bubble" style="left:14%;bottom:53%;--tail:36%" data-alt="それ、誰が使う？|ちょっと調べてみる">はい！質問です</p>
-        <p class="bubble sub" style="left:30%;bottom:49%;--tail:22%" data-alt="画面できた！|動いた…！">AIに聞いてみる？</p>
-        <p class="bubble accent" style="left:45%;bottom:66%;--tail:24%" data-alt="バスの時刻、もっと見やすく|3分で言い切ります">ここ、アプリにできそう！</p>
-        <p class="bubble sub" style="left:60%;bottom:51%;--tail:22%" data-alt="わかる〜|天才では">それ最高（笑）</p>
-        <p class="bubble" style="left:76%;bottom:50%;--tail:30%" data-alt="チキン南蛮で例えると…|青島で試したい">宮崎っぽさ足そう</p>
-        <figcaption class="scene-caption">
-          <span class="note-hand">↑ だいたいこんな感じでやってます（イメージ）</span>
-          <span class="fine">人を押すと、はねます。</span>
-        </figcaption>
+      <figure class="scene" aria-label="スクリーンの前で発表する学生と、机を囲んで盛り上がる学生たちのイラスト">
+        <div class="scene-in">
+        <svg viewBox="0 0 1200 660" aria-hidden="true"><defs> <filter id="boil0" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3.4"/></filter> <filter id="boil1" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="3.4"/></filter> <filter id="boil2" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="17"/><feDisplacementMap in="SourceGraphic" scale="3.4"/></filter> <linearGradient id="wallshade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2e24" stop-opacity=".06"/><stop offset=".6" stop-color="#3a2e24" stop-opacity="0"/><stop offset="1" stop-color="#fffaf0" stop-opacity=".25"/></linearGradient> </defs><g class="boil" filter="url(#boil0)" stroke="#3a2e24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g class="lay" data-depth="0.25"> <rect x="0" y="0" width="1200" height="520" fill="#efe3cf" stroke="none"/> <path d="M0 0 L1200 0 L1200 520 L0 520 Z" fill="url(#wallshade)" stroke="none"/> <rect x="0" y="512" width="1200" height="10" fill="#d9c7a8" stroke="none"/> <rect x="0" y="520" width="1200" height="140" fill="#e2d1b5" stroke="none"/> <path d="M0 520 L1200 520" fill="none"/> <path d="M0 566 L1200 560 M0 616 L1200 610" fill="none" stroke-width="1.2" opacity=".35"/> <polygon points="872,96 1128,96 1070,660 620,660" fill="#fffaf0" opacity=".38" stroke="none"/> <path d="M0 22 Q600 96 1200 26" fill="none" stroke-width="1.6"/><g stroke-width="1.6"><path class="flag" style="animation-delay:-0.37s" d="M58 31 L92 31 L75 65 Z" fill="#d8a73c"/><path class="flag" style="animation-delay:-0.74s" d="M133 38 L167 38 L150 72 Z" fill="#6f7d4e"/><path class="flag" style="animation-delay:-1.11s" d="M208 45 L242 45 L225 79 Z" fill="#6d8fa3"/><path class="flag" style="animation-delay:-1.48s" d="M283 50 L317 50 L300 84 Z" fill="#d9531e"/><path class="flag" style="animation-delay:-1.85s" d="M358 54 L392 54 L375 88 Z" fill="#d8a73c"/><path class="flag" style="animation-delay:-2.22s" d="M433 57 L467 57 L450 91 Z" fill="#6f7d4e"/><path class="flag" style="animation-delay:-2.59s" d="M508 59 L542 59 L525 93 Z" fill="#6d8fa3"/><path class="flag" style="animation-delay:-2.96s" d="M583 60 L617 60 L600 94 Z" fill="#d9531e"/><path class="flag" style="animation-delay:-3.33s" d="M658 60 L692 60 L675 94 Z" fill="#d8a73c"/><path class="flag" style="animation-delay:-3.70s" d="M733 58 L767 58 L750 92 Z" fill="#6f7d4e"/><path class="flag" style="animation-delay:-4.07s" d="M808 56 L842 56 L825 90 Z" fill="#6d8fa3"/><path class="flag" style="animation-delay:-4.44s" d="M883 52 L917 52 L900 86 Z" fill="#d9531e"/><path class="flag" style="animation-delay:-4.81s" d="M958 47 L992 47 L975 81 Z" fill="#d8a73c"/><path class="flag" style="animation-delay:-5.18s" d="M1033 41 L1067 41 L1050 75 Z" fill="#6f7d4e"/><path class="flag" style="animation-delay:-5.55s" d="M1108 34 L1142 34 L1125 68 Z" fill="#6d8fa3"/></g> <!-- 時計（発表の時間） --> <circle cx="770" cy="92" r="25" fill="#faf6ee"/> <path d="M770 92 L781.8 89.9 M770 92 L754.4 101" fill="none" stroke-width="2.6"/> <circle cx="770" cy="92" r="2.5" fill="#3a2e24" stroke="none"/> <!-- ホワイトボード --> <rect x="40" y="124" width="232" height="208" rx="4" fill="#fbf8f1"/> <path d="M46 340 L266 340" stroke-width="5"/> <path d="M76 340 L68 518 M236 340 L244 518" stroke-width="3"/> <g transform="rotate(-5 82.0 160.0)"><rect x="56" y="140" width="52" height="40" fill="#f7e49a" stroke-width="1.4"/><text x="82.0" y="165.0" font-size="14" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">交通</text></g> <g transform="rotate(4 144.0 156.0)"><rect x="118" y="136" width="52" height="40" fill="#f4c4b0" stroke-width="1.4"/><text x="144.0" y="161.0" font-size="14" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">観光</text></g> <g transform="rotate(-3 208.0 162.0)"><rect x="182" y="142" width="52" height="40" fill="#d6dfb5" stroke-width="1.4"/><text x="208.0" y="167.0" font-size="14" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">農業</text></g> <g transform="rotate(3 89.0 220.0)"><rect x="56" y="200" width="66" height="40" fill="#c9dbe0" stroke-width="1.4"/><text x="89.0" y="225.0" font-size="13" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">大学生活</text></g> <g transform="rotate(-4 165.0 226.0)"><rect x="132" y="206" width="66" height="40" fill="#f7e49a" stroke-width="1.4"/><text x="165.0" y="231.0" font-size="13" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">人手不足</text></g> <g transform="rotate(7 232.0 218.0)"><rect x="208" y="198" width="48" height="40" fill="#f4c4b0" stroke-width="1.4"/><text x="232.0" y="223.0" font-size="18" text-anchor="middle" fill="#3a2e24" stroke="none" font-family="Klee One, sans-serif" font-weight="600">？</text></g> <path d="M100 254 C 120 280, 150 286, 176 284 M168 278 L178 284 L169 291" fill="none" stroke-width="1.8"/> <text x="216" y="300" font-family="Klee One, sans-serif" font-weight="600" font-size="20" fill="#d9531e" stroke="none" text-anchor="middle">アプリ！</text> <path d="M180 308 C 200 314, 230 304, 254 310" fill="none" stroke="#d9531e" stroke-width="2.2"/> <!-- スクリーン --> <rect x="292" y="102" width="356" height="12" rx="3" fill="#8c6a48"/> <rect x="300" y="114" width="340" height="180" fill="#fbf8f1"/> <rect x="300" y="294" width="340" height="6" fill="#cfc6b8"/> <path d="M470 300 L470 316" fill="none" stroke-width="1.6"/><circle cx="470" cy="320" r="4" fill="#d9531e" stroke-width="1.4"/> <text x="320" y="152" font-family="Shippori Mincho, serif" font-weight="800" font-size="21" fill="#3a2e24" stroke="none">バスに、乗りたくなる宮崎。</text> <text x="622" y="282" font-family="Cormorant Garamond, serif" font-style="italic" font-size="15" fill="#7a6755" stroke="none" text-anchor="end">2 / 5</text> <path d="M322 166 L470 166" fill="none" stroke="#d9531e" stroke-width="2.4"/> <path d="M330 274 L476 274" fill="none" stroke-width="2"/> <rect class="bar b1" x="342" y="242" width="26" height="32" fill="#6d8fa3" stroke-width="1.6"/> <rect class="bar b2" x="384" y="220" width="26" height="54" fill="#d8a73c" stroke-width="1.6"/> <rect class="bar b3" x="426" y="186" width="26" height="88" fill="#d9531e" stroke-width="1.6"/> <g class="bus"> <rect x="502" y="206" width="104" height="50" rx="12" fill="#d9531e"/> <rect x="514" y="216" width="20" height="16" rx="2" fill="#dfe7e3" stroke-width="1.4"/> <rect x="540" y="216" width="20" height="16" rx="2" fill="#dfe7e3" stroke-width="1.4"/> <rect x="566" y="216" width="20" height="16" rx="2" fill="#dfe7e3" stroke-width="1.4"/> <rect x="590" y="216" width="10" height="30" rx="2" fill="#f7e49a" stroke-width="1.4"/> <circle cx="526" cy="258" r="9" fill="#3a2e24"/><circle cx="584" cy="258" r="9" fill="#3a2e24"/> </g> <text x="554" y="192" font-family="Klee One, sans-serif" font-weight="600" font-size="14" fill="#3a2e24" stroke="none" text-anchor="middle">大学まで15分</text> <!-- 窓 --> <clipPath id="win"><rect x="872" y="96" width="256" height="226"/></clipPath> <g clip-path="url(#win)"> <rect x="872" y="96" width="256" height="226" fill="#dfe7e3" stroke="none"/> <rect x="872" y="270" width="256" height="52" fill="#a9c2c4" stroke="none"/> <path d="M872 284 C 920 278, 960 290, 1010 282 S 1100 280, 1128 286" fill="none" stroke="#faf6ee" stroke-width="2" opacity=".8"/> <circle cx="1086" cy="146" r="22" fill="#f2b38f" stroke="none"/> <g class="cloud"><path d="M900 150 C 900 136, 920 132, 928 142 C 934 130, 958 132, 958 148 C 968 148, 968 162, 956 162 L 904 162 C 892 162, 892 150, 900 150 Z" fill="#faf6ee" stroke-width="1.6"/></g> <g class="palm"> <path d="M950 324 C 952 270, 960 230, 970 186" fill="none" stroke="#8c5e3c" stroke-width="10"/> <path d="M970 186 C 940 164, 908 172, 894 194 C 924 182, 946 184, 970 188 Z" fill="#6f7d4e" stroke-width="1.8"/> <path d="M970 186 C 994 158, 1030 162, 1046 184 C 1016 174, 994 178, 970 188 Z" fill="#6f7d4e" stroke-width="1.8"/> <path d="M970 186 C 950 152, 960 132, 978 126 C 972 148, 974 166, 972 186 Z" fill="#6f7d4e" stroke-width="1.8"/> <path d="M970 186 C 1004 186, 1024 206, 1026 226 C 1008 208, 990 198, 970 190 Z" fill="#6f7d4e" stroke-width="1.8"/> </g> </g> <path d="M1000 96 L1000 322 M872 210 L1128 210" fill="none" stroke-width="3"/> <rect x="872" y="96" width="256" height="226" rx="3" fill="none" stroke-width="4"/> <path d="M860 330 L1140 330" stroke-width="6"/> <!-- 植物 --> <path d="M1132 518 L1118 466 L1182 466 L1168 518 Z" fill="#c8805a"/> <path d="M1150 466 C 1128 430, 1134 396, 1148 382 M1150 466 C 1162 420, 1184 408, 1194 402 M1150 466 C 1140 440, 1114 432, 1102 434" fill="none" stroke="#6f7d4e" stroke-width="6"/> </g><g class="lay" data-depth="0.6"><g class="pp" data-p="pP" data-hx="700" data-hy="268"><g class="ppi"> <path d="M660 470 C 658 398 668 336 700 334 C 732 336 742 398 740 470 Z" fill="#d9531e"/> <path d="M684 336 L700 352 L716 336" fill="none" stroke-width="1.6"/> <rect x="708" y="378" width="20" height="26" rx="2" fill="#faf6ee" stroke-width="1.4"/><text x="718" y="396" font-family="Shippori Mincho, serif" font-weight="800" font-size="13" fill="#d9531e" stroke="none" text-anchor="middle">凡</text> <g class="point"><path d="M676 356 C 662 332 650 304 642 278" fill="none" stroke="#d9531e" stroke-width="12"/><path d="M676 356 C 662 332 650 304 642 278" fill="none"/><circle cx="640" cy="272" r="9.5" fill="#f6e2cb"/><rect x="630" y="256" width="8" height="14" rx="2" fill="#3a2e24" transform="rotate(-30 634 263)"/></g> <g transform="translate(700 386) scale(1.08)"><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M-25 -86 C-26 -114 26 -114 25 -86 C18 -100 -8 -104 -25 -86 Z" fill="#3a2e24"/><circle cx="14" cy="-110" r="10" fill="#3a2e24"/><circle cx="-8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><circle cx="8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><ellipse class="talk" cx="0" cy="-74" rx="6" ry="4.5" fill="#3a2e24" stroke-width="1.4"/><circle cx="-15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/><circle cx="15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/></g> </g></g><g class="pp" data-p="pA" data-hx="250" data-hy="352"><g class="ppw"><g class="ppi" transform="translate(250 470) scale(1)"><path d="M-36 0 C-38 -32 -28 -54 0 -56 C28 -54 38 -32 36 0 Z" fill="#d8a73c"/><path d="M-8 -53 L0 -45 L8 -53" fill="none" stroke-width="1.6"/><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M-27 -70 C-33 -116 33 -116 27 -70 L20 -70 C20 -90 8 -100 -4 -98 C-14 -96 -20 -86 -20 -70 Z" fill="#3a2e24"/><circle cx="-8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><circle cx="8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><path d="M-7 -77 Q0 -69 7 -77" fill="none" stroke-width="2"/><circle cx="-15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/><circle cx="15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/><g class="arm-wave"><path d="M26 -38 C40 -64 44 -92 46 -120" fill="none" stroke="#d8a73c" stroke-width="11"/><path d="M26 -38 C40 -64 44 -92 46 -120" fill="none"/><circle cx="47" cy="-126" r="9.5" fill="#f6e2cb"/></g></g></g></g><g class="pp" data-p="pB" data-hx="385" data-hy="352"><g class="ppw bob"><g class="ppi" transform="translate(385 470) scale(1)"><path d="M-36 0 C-38 -32 -28 -54 0 -56 C28 -54 38 -32 36 0 Z" fill="#6d8fa3"/><path d="M-8 -53 L0 -45 L8 -53" fill="none" stroke-width="1.6"/><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M-25 -86 C-26 -114 26 -114 25 -86 C18 -100 -8 -104 -25 -86 Z" fill="#54453a"/><circle cx="-8" cy="-85" r="2.2" fill="#3a2e24" stroke="none"/><circle cx="8" cy="-85" r="2.2" fill="#3a2e24" stroke="none"/><path d="M-4 -75 Q0 -73 4 -75" fill="none" stroke-width="1.8"/><circle cx="-9" cy="-85" r="7.5" fill="none" stroke-width="1.8"/><circle cx="9" cy="-85" r="7.5" fill="none" stroke-width="1.8"/><path d="M-1.5 -86 L1.5 -86" fill="none" stroke-width="1.8"/><g class="typing"><circle cx="-26" cy="-4" r="7" fill="#f6e2cb"/><circle cx="26" cy="-2" r="7" fill="#f6e2cb"/></g></g></g></g><g class="pp" data-p="pC" data-hx="525" data-hy="352"><g class="ppw bob"><g class="ppi" transform="translate(525 470) scale(1)"><path d="M-36 0 C-38 -32 -28 -54 0 -56 C28 -54 38 -32 36 0 Z" fill="#6f7d4e"/><path d="M-8 -53 L0 -45 L8 -53" fill="none" stroke-width="1.6"/><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M-25 -84 C-28 -112 28 -112 25 -84 L20 -94 L12 -88 L6 -100 L-4 -90 L-12 -100 L-18 -88 Z" fill="#3a2e24"/><circle cx="-8" cy="-86" r="2.8" fill="#3a2e24" stroke="none"/><circle cx="8" cy="-86" r="2.8" fill="#3a2e24" stroke="none"/><ellipse cx="0" cy="-73" rx="3.6" ry="4.4" fill="#3a2e24" stroke-width="1.4"/><path d="M-14 -96 L-4 -98 M4 -98 L14 -96" fill="none" stroke-width="1.8"/><path d="M26 -38 C34 -52 26 -62 14 -64" fill="none" stroke="#6f7d4e" stroke-width="10"/><path d="M26 -38 C34 -52 26 -62 14 -64" fill="none"/><circle cx="12" cy="-64" r="8.5" fill="#f6e2cb"/></g></g></g><g class="pp" data-p="pD" data-hx="850" data-hy="352"><g class="ppw"><g class="ppi" transform="translate(850 470) scale(1)"><path d="M-36 0 C-38 -32 -28 -54 0 -56 C28 -54 38 -32 36 0 Z" fill="#b9868a"/><path d="M-8 -53 L0 -45 L8 -53" fill="none" stroke-width="1.6"/><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M20 -98 C44 -100 46 -70 36 -58 C36 -74 32 -86 18 -90 Z" fill="#8c5e3c"/><path d="M-26 -82 C-28 -114 28 -114 26 -82 C20 -98 -6 -104 -26 -82 Z" fill="#8c5e3c"/><path d="M-12 -85 Q-8 -91 -4 -85 M4 -85 Q8 -91 12 -85" fill="none" stroke-width="2.2"/><path d="M-8 -77 Q0 -62 8 -77 Z" fill="#3a2e24" stroke-width="1.6"/><path d="M-4 -70 Q0 -67 4 -70" fill="#d9531e" stroke="none"/><circle cx="-15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/><circle cx="15" cy="-77" r="4.5" fill="#f2b38f" stroke="none" opacity=".8"/><path d="M-28 -42 C-24 -30 -16 -34 -10 -40" fill="none" stroke="#b9868a" stroke-width="10"/><path d="M-28 -42 C-24 -30 -16 -34 -10 -40" fill="none"/><path d="M28 -42 C24 -30 16 -34 10 -40" fill="none" stroke="#b9868a" stroke-width="10"/><path d="M28 -42 C24 -30 16 -34 10 -40" fill="none"/><g class="clap-l"><circle cx="-9" cy="-44" r="8.5" fill="#f6e2cb"/></g><g class="clap-r"><circle cx="9" cy="-44" r="8.5" fill="#f6e2cb"/></g></g></g></g><g class="pp" data-p="pE" data-hx="985" data-hy="352"><g class="ppw bob"><g class="ppi" transform="translate(985 470) scale(1)"><path d="M-36 0 C-38 -32 -28 -54 0 -56 C28 -54 38 -32 36 0 Z" fill="#8c5e3c"/><path d="M-8 -53 L0 -45 L8 -53" fill="none" stroke-width="1.6"/><circle cx="-24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="24" cy="-83" r="5" fill="#f6e2cb"/><circle cx="0" cy="-84" r="24" fill="#f6e2cb"/><path d="M-25 -86 C-26 -114 26 -114 25 -86 Z" fill="#6d8fa3"/><path d="M-26 -88 L38 -88" stroke-width="5" stroke="#6d8fa3"/><path d="M-26 -88 L38 -88" fill="none"/><circle cx="0" cy="-110" r="3" fill="#3a2e24" stroke="none"/><circle cx="-8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><circle cx="8" cy="-86" r="2.3" fill="#3a2e24" stroke="none"/><path d="M-7 -77 Q0 -69 7 -77" fill="none" stroke-width="2"/><path d="M28 -40 C40 -30 40 -20 32 -14" fill="none" stroke="#8c5e3c" stroke-width="10"/><path d="M28 -40 C40 -30 40 -20 32 -14" fill="none"/><path d="M22 -46 L26 -16 L44 -16 L48 -46 Z" fill="#faf6ee"/><path d="M48 -40 C56 -40 56 -26 47 -26" fill="none" stroke-width="2"/><circle cx="30" cy="-22" r="8" fill="#f6e2cb"/><g class="steam" fill="none" stroke-width="1.6"><path d="M30 -54 C26 -62 34 -66 30 -74"/><path d="M40 -54 C36 -62 44 -66 40 -74"/></g></g></g></g><g class="idea" transform="translate(568 334) scale(.82)"> <circle class="glow" cx="0" cy="0" r="30" fill="#f7e49a" stroke="none" opacity=".6"/> <path d="M0 -20 C -13 -20 -18 -10 -17 -2 C -16 7 -9 10 -7 18 L 7 18 C 9 10 16 7 17 -2 C 18 -10 13 -20 0 -20 Z" fill="#faf6ee" stroke-width="2"/> <path d="M-6 24 L6 24 M-5 29 L5 29" fill="none" stroke-width="2"/> <path d="M-4 18 L-2 4 L0 9 L2 4 L4 18" fill="none" stroke="#d9531e" stroke-width="1.6"/> <g class="rays" stroke="#d9531e" stroke-width="2.4" fill="none"><path d="M0 -32 L0 -40"/><path d="M-24 -22 L-30 -28"/><path d="M24 -22 L30 -28"/><path d="M-30 0 L-38 0"/><path d="M30 0 L38 0"/></g> </g><ellipse cx="600" cy="606" rx="480" ry="14" fill="#3a2e24" opacity=".08" stroke="none"/><path d="M150 470 L1050 470 L1086 500 L114 500 Z" fill="#c89a6c"/><path d="M114 500 L1086 500 L1086 516 L114 516 Z" fill="#a87a4f"/><path d="M150 516 L150 600 M1050 516 L1050 600" stroke-width="8" stroke="#8c6a48"/><rect x="349" y="428" width="72" height="44" rx="4" fill="#cfc6b8"/><circle cx="385" cy="448" r="9" fill="#d9531e" stroke-width="1.4"/><text x="385" y="453" font-family="Shippori Mincho, serif" font-weight="800" font-size="12" fill="#faf6ee" stroke="none" text-anchor="middle">凡</text><rect x="814" y="430" width="72" height="42" rx="4" fill="#cfc6b8"/><rect x="824" y="438" width="16" height="12" rx="2" fill="#6d8fa3" stroke-width="1.2" transform="rotate(-8 832 444)"/><circle cx="868" cy="456" r="7" fill="#d8a73c" stroke-width="1.2"/><path d="M846 460 l4 -8 l4 8 z" fill="#f4c4b0" stroke-width="1.2"/><path d="M488 476 L524 472 L526 490 L486 494 Z" fill="#faf6ee" stroke-width="1.6"/><path d="M524 472 L560 476 L562 494 L526 490 Z" fill="#faf6ee" stroke-width="1.6"/><path d="M494 482 L516 480 M494 487 L512 486 M532 480 L552 482" fill="none" stroke-width="1.2"/><path d="M566 486 L594 478" stroke-width="3.5" stroke="#d9531e"/><rect x="204" y="478" width="36" height="14" fill="#f7e49a" stroke-width="1.4" transform="rotate(-6 222 485)"/><rect x="246" y="482" width="30" height="12" fill="#f4c4b0" stroke-width="1.4" transform="rotate(5 261 488)"/><rect x="660" y="478" width="54" height="14" fill="#faf6ee" stroke-width="1.4" transform="rotate(3 687 485)"/></g><g class="lay" data-depth="1"> <g class="plane"><path d="M-14 -6 L16 0 L-14 8 L-8 1 Z" fill="#faf6ee" stroke-width="1.8"/><path d="M-8 1 L16 0" fill="none" stroke-width="1.2"/> <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" path="M-80 230 C 200 150, 380 300, 640 200 S 1000 120, 1300 240"/></g> <g class="sparks" fill="#d8a73c" stroke-width="1.4"> <path class="spark" d="M776 260 l4 -11 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 z"/> <path class="spark s2" d="M846 360 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 z" fill="#d9531e"/> <path class="spark s3" d="M296 360 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 z" fill="#6d8fa3"/> <path class="spark s2" d="M640 70 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 z"/> </g> </g><g class="lay" data-depth="1.3"> <rect x="0" y="628" width="1200" height="40" fill="#b9875a"/> <g class="pp" data-p="pF" data-hx="300" data-hy="505.0"><g class="ppi" transform="translate(300 640) scale(1.35)"><g class="cheer"><path d="M-30 -22 C-44 -50 -50 -80 -48 -104" fill="none" stroke="#4f6b7a" stroke-width="13"/><path d="M-30 -22 C-44 -50 -50 -80 -48 -104" fill="none"/><path d="M30 -22 C44 -50 50 -80 48 -104" fill="none" stroke="#4f6b7a" stroke-width="13"/><path d="M30 -22 C44 -50 50 -80 48 -104" fill="none"/><circle cx="-48" cy="-110" r="11" fill="#f6e2cb"/><circle cx="48" cy="-110" r="11" fill="#f6e2cb"/></g><path d="M-52 70 C-54 6 -38 -26 0 -28 C38 -26 54 6 52 70 Z" fill="#4f6b7a"/><circle cx="-30" cy="-56" r="6" fill="#f6e2cb"/><circle cx="30" cy="-56" r="6" fill="#f6e2cb"/><circle cx="0" cy="-58" r="31" fill="#3a2e24"/></g></g> <g class="pp" data-p="pG" data-hx="800" data-hy="516.0"><g class="ppi" transform="translate(800 646) scale(1.3)"><path d="M-52 70 C-54 6 -38 -26 0 -28 C38 -26 54 6 52 70 Z" fill="#5a6640"/><circle cx="-30" cy="-56" r="6" fill="#f6e2cb"/><circle cx="30" cy="-56" r="6" fill="#f6e2cb"/><circle cx="0" cy="-58" r="31" fill="#8c5e3c"/><path d="M-8 -40 C-14 -10 6 0 4 14 C14 0 10 -24 10 -40 Z" fill="#8c5e3c"/><circle cx="0" cy="-36" r="5" fill="#d9531e"/></g></g> <g class="pc"> <ellipse cx="1040" cy="570" rx="110" ry="60" fill="#fff6d8" opacity=".5" stroke="none"/> <rect x="962" y="520" width="160" height="100" rx="7" fill="#3a2e24"/> <rect x="970" y="527" width="144" height="86" rx="3" fill="#faf6ee" stroke="none"/> <rect x="970" y="527" width="144" height="18" fill="#d9531e" stroke="none"/> <text x="980" y="540" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="10" fill="#faf6ee" stroke="none">宮崎駅 → 宮崎大学</text> <text x="980" y="560" font-family="Zen Kaku Gothic New, sans-serif" font-size="9" fill="#7a6755" stroke="none">次のバス</text> <text class="clock-num" x="980" y="588" font-family="Shippori Mincho, serif" font-weight="800" font-size="26" fill="#3a2e24" stroke="none">14:05</text> <rect x="1060" y="574" width="44" height="16" rx="8" fill="#6d8fa3" stroke-width="1.2"/> <text x="1082" y="586" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="8" fill="#faf6ee" stroke="none" text-anchor="middle">通知</text> <rect x="980" y="598" width="90" height="5" rx="2" fill="#e5d7bf" stroke="none"/> <path d="M948 620 L1136 620 L1154 634 L930 634 Z" fill="#cfc6b8"/> </g> <path d="M140 640 L144 616 L170 616 L174 640 Z" fill="#faf6ee"/><path d="M174 622 C 182 622 182 634 173 634" fill="none" stroke-width="2"/> <rect x="500" y="634" width="40" height="16" fill="#c9dbe0" stroke-width="1.4" transform="rotate(-8 520 642)"/> <rect x="548" y="636" width="34" height="14" fill="#f7e49a" stroke-width="1.4" transform="rotate(6 565 643)"/> <rect x="600" y="632" width="26" height="40" rx="4" fill="#3a2e24" transform="rotate(70 613 652)"/> </g><g class="pops"></g></g></svg>
+        <p class="bubble" data-for="pA" style="left:8%;bottom:46%;--tail:72%" data-alt="それ、誰が使う？|料金はどうする？|ちょっと調べてみる">はい！質問です</p>
+        <p class="bubble sub" data-for="pB" style="left:27%;bottom:46%;--tail:30%" data-alt="画面できた！|動いた…！|AIに聞いてみよ">いま調べてる</p>
+        <p class="bubble accent" data-for="pP" style="left:56%;bottom:60%;--tail:16%" data-alt="バスの時刻を、もっと見やすく|ここ、アプリにできます|あと30秒で言い切ります">乗りたくなる理由をつくる！</p>
+        <p class="bubble sub" data-for="pD" style="left:66%;bottom:46%;--tail:26%" data-alt="わかる〜|天才では|それ使いたい">それ最高（笑）</p>
+        <p class="bubble" data-for="pE" style="left:80%;bottom:51%;--tail:30%" data-alt="チキン南蛮で例えると…|青島で試したい|宮崎っぽさ足そう">いいね、それ</p>
+        <p class="bubble sub" data-for="pF" style="left:7%;bottom:24%;--tail:78%" data-alt="ナイス！|拍手〜！|次おれ？">いいぞー！</p>
+        <p class="bubble" data-for="pC" style="left:47%;bottom:54%;--tail:30%;display:none" data-alt="ひらめいた！|それだ！">ひらめいた！</p>
+      </div>
       </figure>
 
       <div class="stats">
@@ -284,7 +152,7 @@
         <h2 id="act-title">やっていること、3つ。</h2>
       </div>
       <div class="boards">
-        <a class="board rv" href="./ideathon/">
+        <a class="board rv tilt-card" href="./ideathon/">
           <div class="board-art">
             <svg viewBox="0 0 240 180" aria-hidden="true" stroke="#3a2e24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="22" y="30" width="54" height="44" fill="#f7e49a" transform="rotate(-7 49 52)"/>
@@ -303,7 +171,7 @@
           <p>企業や地域のお題について、ひとりずつ案を考えて発表します。順位はつけません。</p>
           <span class="go">開催案内へ</span>
         </a>
-        <a class="board rv" href="./records/#hackathon">
+        <a class="board rv tilt-card" href="./records/#hackathon">
           <div class="board-art">
             <svg viewBox="0 0 240 180" aria-hidden="true" stroke="#3a2e24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M30 128 L100 128 L112 144 L18 144 Z" fill="#cfc6b8"/>
@@ -324,7 +192,7 @@
           <p>チームで案を出し合って、アプリを試作します。11月に第0回を4人でやりました。</p>
           <span class="go">第0回の記録へ</span>
         </a>
-        <a class="board rv" href="./about/#ai-course">
+        <a class="board rv tilt-card" href="./about/#ai-course">
           <div class="board-art">
             <svg viewBox="0 0 240 180" aria-hidden="true" stroke="#3a2e24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="62" cy="86" r="22" fill="#f6e2cb"/>
@@ -376,7 +244,6 @@
               <path d="M-8 -27 C -8 -37 8 -37 8 -27 Z" fill="#3a2e24"/>
             </g>
           </g>
-          <text x="980" y="30" font-family="Klee One, sans-serif" font-weight="600" font-size="15" fill="#d9531e" text-anchor="end">ここはまだ工事中</text>
         </svg>
         <ol class="route-stops">
           <li class="rv"><span class="en">Step 1 — Ideathon</span><h3>アイデアソンに来てみる</h3><p>ひとりで、お題に案を出して3分で発表。経験はいりません。</p></li>
@@ -439,7 +306,7 @@
       <div class="sec-title rv">
         <span class="label">Warm Up</span>
         <h2 id="gacha-title">宮崎お題ガチャ</h2>
-        <p>アイデアソンの練習に。まわして出たお題で、30秒だけ考えてみてください。</p>
+        <p>出たお題で、30秒だけ考えてみる。アイデアソンは、だいたいこのノリです。</p>
       </div>
       <div class="gacha rv">
         <div class="gacha-machine" aria-hidden="true">
@@ -461,17 +328,23 @@
         </div>
         <div class="gacha-out">
           <div class="gacha-card" aria-live="polite">
-            <span class="label">Today's Question</span>
-            <p class="gacha-q">ボタンを押すと、宮崎のお題が出てきます。</p>
-            <div class="gacha-tags"></div>
+            <span class="label">Practice Question</span>
+            <p class="gacha-q">宮崎の大学生が、もっとバスに乗りたくなるには？</p>
+            <div class="gacha-tags"><span class="chip ghost">#交通</span><span class="chip ghost">#大学生活</span></div>
             <p class="gacha-hint">ヒント：まず「誰が困っている？」を一言で書くと進みやすい。</p>
           </div>
           <button class="gacha-btn" type="button"><span>ガチャをまわす</span> <span aria-hidden="true">↻</span></button><span class="gacha-count"></span>
-          <p class="fine" style="margin-top:14px">練習用のお題です。12月20日の本番のお題は、宮崎の企業から募集しています。</p>
         </div>
       </div>
     </div>
   </section>
+
+  <div class="marquee shu tilt" aria-hidden="true">
+    <div class="marquee-track">
+      <span>12.20 <i>Sun</i> <b>●</b> 宮崎大学＋オンライン <b>●</b> 参加無料 <b>●</b> 申込は12/19まで <b>●</b> 大学生ならだれでも <b>●</b></span>
+      <span>12.20 <i>Sun</i> <b>●</b> 宮崎大学＋オンライン <b>●</b> 参加無料 <b>●</b> 申込は12/19まで <b>●</b> 大学生ならだれでも <b>●</b></span>
+    </div>
+  </div>
 
   <!-- お知らせ -->
   <section class="block tint" id="news" aria-labelledby="news-title">
@@ -496,7 +369,7 @@
         <h2 id="contact-title">気になったら、気軽にどうぞ。</h2>
       </div>
       <div class="doors">
-        <div class="door rv">
+        <div class="door rv tilt-card">
           <span class="en">For Students</span>
           <h3>学生のみなさん</h3>
           <p>イベントに来てみたい、運営をやってみたい、話だけ聞きたい。どれでも、InstagramのDMで大丈夫です。</p>
@@ -505,7 +378,7 @@
             <a class="text-link" href="./ideathon/#join">12/20に申し込む</a>
           </div>
         </div>
-        <div class="door rv">
+        <div class="door rv tilt-card">
           <span class="en">For Companies</span>
           <h3>企業・地域のみなさん</h3>
           <p>学生に考えてほしいお題があれば、お寄せください。12月20日のお題は12月16日（水）まで募集しています。</p>

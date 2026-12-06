@@ -629,6 +629,118 @@ h1, h2, h3, .cover-title, .gacha-q { word-break: auto-phrase; text-wrap: balance
 @media (max-width: 640px) {
   .cover-title { font-size: 19px; letter-spacing: .12em; }
   .cover-place { font-size: 11px; letter-spacing: .1em; }
-  .scene .bubble.sub { display: none; }
   .hog { display: none; }
+}
+
+/* ---------- 作業風景（描き直し版） ---------- */
+.scene { margin-top: 56px; }
+.scene svg { overflow: hidden; border: 1.5px solid var(--ink); border-radius: 6px; background: #efe3cf; box-shadow: 10px 10px 0 var(--ink); cursor: pointer; touch-action: pan-y; }
+.scene .pp { cursor: pointer; }
+.scene .pp:hover, .scene .pp.hop { animation: hop .55s ease; }
+.scene .lay { transition: transform .5s cubic-bezier(.2, .7, .3, 1); }
+.scene .flag, .scene .bar, .scene .clap-l, .scene .clap-r, .scene .cheer, .scene .talk, .scene .glow, .scene .rays, .scene .spark, .scene .point, .scene .bus { transform-box: fill-box; }
+.scene .flag { transform-origin: 50% 0; }
+.scene .bar { transform-origin: 50% 100%; }
+.scene .glow, .scene .rays, .scene .spark, .scene .talk { transform-origin: 50% 50%; }
+.scene .cheer { transform-origin: 50% 100%; }
+.scene .point { transform-origin: 100% 100%; }
+.pops text { font: 800 28px var(--serif); fill: var(--shu); stroke: none; animation: popup 1s ease-out forwards; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes popup { 0% { opacity: 0; transform: translateY(10px) scale(.4); } 25% { opacity: 1; transform: translateY(-6px) scale(1.2); } 100% { opacity: 0; transform: translateY(-46px) scale(1); } }
+@media (prefers-reduced-motion: no-preference) {
+  .scene .flag { animation: flag 2.4s ease-in-out infinite; }
+  .scene .clap-l { animation: clapl .5s ease-in-out infinite; }
+  .scene .clap-r { animation: clapr .5s ease-in-out infinite; }
+  .scene .cheer { animation: cheer .8s ease-in-out infinite; }
+  .scene .talk { animation: talk .32s steps(2) infinite; }
+  .scene .glow { animation: glow 1.6s ease-in-out infinite; }
+  .scene .rays { animation: rays 1.6s ease-in-out infinite; }
+  .scene .spark { animation: twinkle 1.8s ease-in-out infinite; }
+  .scene .spark.s2 { animation-delay: -.6s; }
+  .scene .spark.s3 { animation-delay: -1.2s; }
+  .scene .cloud { animation: cloud 16s linear infinite; }
+  .scene .point { animation: point 2.2s ease-in-out infinite; }
+  .scene .bus { animation: busgo 3s ease-in-out infinite; }
+  .scene.in .bar { animation: grow 1s cubic-bezier(.2, 1.4, .4, 1) both; }
+  .scene.in .b2 { animation-delay: .15s; }
+  .scene.in .b3 { animation-delay: .3s; }
+}
+@keyframes flag { 50% { transform: rotate(7deg); } }
+@keyframes clapl { 50% { transform: translateX(6px); } }
+@keyframes clapr { 50% { transform: translateX(-6px); } }
+@keyframes cheer { 50% { transform: translateY(-8px); } }
+@keyframes talk { 50% { transform: scaleY(.35); } }
+@keyframes glow { 50% { transform: scale(1.35); opacity: .25; } }
+@keyframes rays { 50% { transform: scale(1.18); } }
+@keyframes twinkle { 0%, 100% { transform: scale(.4) rotate(0); opacity: .3; } 50% { transform: scale(1.1) rotate(45deg); opacity: 1; } }
+@keyframes cloud { from { transform: translateX(-60px); } to { transform: translateX(260px); } }
+@keyframes point { 50% { transform: rotate(-6deg); } }
+@keyframes busgo { 50% { transform: translateX(8px); } }
+@keyframes grow { from { transform: scaleY(0); } }
+@media (max-width: 640px) { .scene svg { box-shadow: 6px 6px 0 var(--ink); } }
+
+/* ---------- ワクワク用の小物 ---------- */
+/* 見出しの下に手描きの線が引かれる */
+.sec-title h2 { position: relative; display: inline-block; }
+.sec-title h2::after {
+  content: ""; position: absolute; left: 0; bottom: -10px; height: 12px; width: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 40 2, 70 11, 110 6 S 170 3, 198 7' fill='none' stroke='%23d9531e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left center / 100% 100%;
+  transition: width .9s .25s cubic-bezier(.3, .7, .2, 1);
+}
+.sec-title.center h2::after { left: 50%; translate: -50% 0; }
+.sec-title.in h2::after { width: min(100%, 220px); }
+.dark .sec-title h2::after { filter: brightness(1.25); }
+
+/* 蛍光ペン */
+.mark { background: linear-gradient(transparent 60%, rgba(247, 228, 154, .95) 60%) no-repeat 0 0 / 0% 100%; transition: background-size 1s .4s ease; }
+.in .mark, .mark.in { background-size: 100% 100%; }
+.dark .mark { background-image: linear-gradient(transparent 60%, rgba(217, 83, 30, .7) 60%); }
+
+/* 表紙の落書き */
+.doodles { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.doodle { position: absolute; width: 46px; height: 46px; transition: transform .6s cubic-bezier(.2, .7, .3, 1); }
+.doodle svg { width: 100%; height: 100%; overflow: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  .doodle svg { animation: floaty 5s ease-in-out infinite; }
+  .doodle:nth-child(2n) svg { animation-duration: 6.5s; animation-direction: reverse; }
+  .doodle:nth-child(3n) svg { animation-duration: 4.2s; }
+}
+@keyframes floaty { 50% { transform: translateY(-10px) rotate(12deg); } }
+
+/* カウントダウン（秒まで） */
+.cc-clock { display: block; margin-top: 2px; font: 600 14px/1.2 var(--serif); color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.countdown { display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap; }
+.countdown div { min-width: 76px; padding: 10px 8px 8px; text-align: center; background: var(--paper-3); color: var(--ink); border: 1.5px solid var(--ink); box-shadow: 4px 4px 0 var(--shu); }
+.countdown b { display: block; font: 800 34px/1 var(--serif); font-variant-numeric: tabular-nums; }
+.countdown span { font-size: 11px; color: var(--body); letter-spacing: .1em; }
+.countdown b.tick { animation: tick .3s ease; }
+@keyframes tick { from { transform: translateY(-6px); opacity: .3; } }
+
+/* 2本目の帯（朱） */
+.marquee.shu { background: var(--shu); border-color: var(--shu); }
+.marquee.shu .marquee-track span { color: var(--paper-3); }
+.marquee.shu .marquee-track b { color: var(--ink); }
+.marquee.shu .marquee-track i { color: #fde3cf; }
+@media (prefers-reduced-motion: no-preference) { .marquee.shu .marquee-track { animation-direction: reverse; animation-duration: 26s; } }
+.marquee.tilt { transform: rotate(-1.6deg); margin: 30px -10px; position: relative; z-index: 2; }
+
+/* カードが指の方へ傾く */
+.tilt-card { transform-style: preserve-3d; will-change: transform; }
+
+/* 紙吹雪 */
+.confetti { position: fixed; inset: 0; z-index: 200; pointer-events: none; }
+
+/* 次への呼びかけ帯 */
+.cta-band { position: relative; overflow: hidden; text-align: center; }
+.cta-band h2 { font-size: clamp(30px, 5vw, 56px); line-height: 1.3; }
+.cta-band .countdown { justify-content: center; }
+.cta-band .actions { justify-content: center; }
+.cta-band .big-date { display: block; font: 800 clamp(80px, 16vw, 200px)/1 var(--serif); color: var(--shu); letter-spacing: -.02em; opacity: .14; position: absolute; left: 50%; top: 50%; translate: -50% -50%; pointer-events: none; white-space: nowrap; }
+.cta-band .wrap { position: relative; }
+
+.scene-in { position: relative; }
+@media (max-width: 760px) {
+  .scene { overflow-x: auto; margin-inline: -20px; padding: 0 20px 18px; scrollbar-width: none; }
+  .scene::-webkit-scrollbar { display: none; }
+  .scene-in { width: 720px; }
+  .scene .bubble { font-size: 12px; padding: 5px 10px 6px; }
 }

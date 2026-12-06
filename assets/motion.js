@@ -27,7 +27,7 @@
       text$.innerHTML = '<b>宮崎AIアイデアソン</b>13:00から開催';
     } else {
       days$.textContent = days;
-      text$.innerHTML = '<b>日後、アイデアソン</b>12月20日（日）／申込は前日まで';
+      text$.innerHTML = '<b>日後、アイデアソン</b>12月20日（日）13:00 スタート<span class="cc-clock"></span>';
     }
   });
 
@@ -207,21 +207,26 @@
     const bubbles = $$('.bubble', scene);
     bubbles.forEach((b, i) => setTimeout(() => b.classList.add('in'), reduce.matches ? 0 : 300 + i * 420));
     if (reduce.matches) return;
-    const lines = $$('[data-alt]', scene);
+    const lines = $$('[data-alt]', scene).filter(b => b.style.display !== 'none');
     setInterval(() => {
       if (document.hidden || !lines.length) return;
-      const b = lines[Math.floor(Math.random() * lines.length)];
-      b.classList.remove('in');
-      setTimeout(() => {
-        const alt = b.dataset.alt.split('|');
-        const cur = b.textContent;
-        const next = alt.find(a => a !== cur) || alt[0];
-        b.dataset.alt = [...alt.filter(a => a !== next), cur].join('|');
-        b.textContent = next;
-        b.classList.add('in');
-      }, 380);
+      nextLine(lines[Math.floor(Math.random() * lines.length)]);
     }, 2600);
   }
+
+  function nextLine(b) {
+    b.style.display = '';
+    b.classList.remove('in');
+    setTimeout(() => {
+      const alt = b.dataset.alt.split('|');
+      const cur = b.textContent;
+      const next = alt[0];
+      b.dataset.alt = [...alt.slice(1), cur].join('|');
+      b.textContent = next;
+      b.classList.add('in');
+    }, 300);
+  }
+  window.__nextLine = nextLine;
 
   /* ルート図：スクロールに合わせて人が歩く */
   const route = $('.route');
@@ -320,5 +325,132 @@
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     map.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+})();
+
+/* ---- ワクワク用の仕掛け ---- */
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const start = new Date('2026-12-20T13:00:00+09:00');
+  const pad = n => String(n).padStart(2, '0');
+
+  /* 紙吹雪 */
+  let cv, cx, bits = [], raf = 0;
+  const colors = ['#d9531e', '#d8a73c', '#6f7d4e', '#6d8fa3', '#f4c4b0', '#3a2e24'];
+  window.confetti = (x = innerWidth / 2, y = innerHeight / 3, n = 90) => {
+    if (reduce) return;
+    if (!cv) {
+      cv = document.createElement('canvas'); cv.className = 'confetti';
+      document.body.appendChild(cv); cx = cv.getContext('2d');
+    }
+    cv.width = innerWidth; cv.height = innerHeight;
+    for (let i = 0; i < n; i++) {
+      const a = -Math.PI / 2 + (Math.random() - .5) * 2.2, v = 6 + Math.random() * 9;
+      bits.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: Math.random() * 6.28, vr: (Math.random() - .5) * .4,
+        w: 6 + Math.random() * 7, h: 4 + Math.random() * 6, c: colors[i % colors.length], life: 0 });
+    }
+    if (!raf) raf = requestAnimationFrame(step);
+  };
+  function step() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    bits = bits.filter(b => b.life < 150 && b.y < cv.height + 40);
+    for (const b of bits) {
+      b.life++; b.vy += .28; b.vx *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr;
+      cx.save(); cx.translate(b.x, b.y); cx.rotate(b.r); cx.scale(1, Math.cos(b.life * .2));
+      cx.fillStyle = b.c; cx.fillRect(-b.w / 2, -b.h / 2, b.w, b.h); cx.restore();
+    }
+    raf = bits.length ? requestAnimationFrame(step) : 0;
+    if (!raf) cx.clearRect(0, 0, cv.width, cv.height);
+  }
+
+  /* 秒まで動くカウントダウン */
+  const tickers = $$('[data-ticker]');
+  const clocks = $$('.cc-clock');
+  const tick = () => {
+    const ms = start - Date.now();
+    const parts = ms > 0 ? [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60] : [0, 0, 0, 0];
+    clocks.forEach(c => { c.textContent = ms > 0 ? `${pad(parts[1])}:${pad(parts[2])}:${pad(parts[3])}` : ''; });
+    tickers.forEach(t => {
+      $$('b', t).forEach((b, i) => {
+        const v = i === 0 ? String(parts[0]) : pad(parts[i]);
+        if (b.textContent !== v) { b.textContent = v; if (!reduce) { b.classList.remove('tick'); void b.offsetWidth; b.classList.add('tick'); } }
+      });
+    });
+  };
+  if (tickers.length || clocks.length) { tick(); setInterval(tick, 1000); }
+
+  /* 表紙の落書き：カーソルの反対へ少し逃げる */
+  const cover = $('.cover');
+  if (cover && !reduce) {
+    const ds = $$('.doodle', cover);
+    cover.addEventListener('pointermove', e => {
+      const b = cover.getBoundingClientRect();
+      const nx = (e.clientX - b.left) / b.width - .5, ny = (e.clientY - b.top) / b.height - .5;
+      ds.forEach((d, i) => { const k = 14 + (i % 3) * 12; d.style.transform = `translate(${-nx * k}px, ${-ny * k}px)`; });
+    });
+  }
+
+  /* 作業風景：線がふるえる・奥行き・押すと反応 */
+  const scene = $('.scene');
+  if (scene) {
+    const svg = $('svg', scene);
+    if (scene.scrollWidth > scene.clientWidth) scene.scrollLeft = (scene.scrollWidth - scene.clientWidth) / 2;
+    const boil = $('.boil', scene);
+    const layers = $$('.lay', scene);
+    const pops = $('.pops', scene);
+    let visible = false, k = 0;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(scene);
+    if (reduce) { svg.pauseAnimations && svg.pauseAnimations(); }
+    else {
+      setInterval(() => { if (visible && !document.hidden) { k = (k + 1) % 3; boil.setAttribute('filter', `url(#boil${k})`); } }, 150);
+      scene.addEventListener('pointermove', e => {
+        const b = svg.getBoundingClientRect();
+        const nx = (e.clientX - b.left) / b.width - .5, ny = (e.clientY - b.top) / b.height - .5;
+        layers.forEach(l => { const d = +l.dataset.depth; l.style.transform = `translate(${-nx * d * 22}px, ${-ny * d * 12}px)`; });
+      });
+      scene.addEventListener('pointerleave', () => layers.forEach(l => { l.style.transform = ''; }));
+    }
+    const marks = ['！', '★', '♪', 'いいね', '！？', '✓'];
+    let m = 0;
+    $$('.pp', scene).forEach(pp => {
+      pp.addEventListener('click', e => {
+        e.stopPropagation();
+        pp.classList.remove('hop'); void pp.getBBox(); pp.classList.add('hop');
+        setTimeout(() => pp.classList.remove('hop'), 600);
+        const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        t.setAttribute('x', pp.dataset.hx); t.setAttribute('y', pp.dataset.hy); t.setAttribute('text-anchor', 'middle');
+        t.textContent = marks[m++ % marks.length];
+        pops.appendChild(t); setTimeout(() => t.remove(), 1000);
+        const b = $(`.bubble[data-for="${pp.dataset.p}"]`, scene);
+        if (b && window.__nextLine) window.__nextLine(b);
+      });
+    });
+    svg.addEventListener('click', e => { if (!e.target.closest('.pp')) confetti(e.clientX, e.clientY, 40); });
+  }
+
+  /* カードが指の方へ傾く */
+  if (!reduce && matchMedia('(hover: hover)').matches) {
+    $$('.tilt-card').forEach(c => {
+      c.addEventListener('pointermove', e => {
+        const b = c.getBoundingClientRect();
+        const nx = (e.clientX - b.left) / b.width - .5, ny = (e.clientY - b.top) / b.height - .5;
+        c.style.transform = `perspective(900px) rotateY(${nx * 8}deg) rotateX(${-ny * 8}deg) translateY(-4px)`;
+      });
+      c.addEventListener('pointerleave', () => { c.style.transform = ''; });
+    });
+  }
+
+  /* 紙吹雪のきっかけ */
+  $$('[data-confetti]').forEach(el => el.addEventListener('click', e => confetti(e.clientX, e.clientY)));
+  const stamp = $('.ticket .stamp, .event-head .stamp');
+  if (stamp) { stamp.style.pointerEvents = 'auto'; stamp.style.cursor = 'pointer'; stamp.addEventListener('click', e => confetti(e.clientX, e.clientY)); }
+  const gbtn = $('.gacha-btn');
+  if (gbtn) gbtn.addEventListener('click', () => setTimeout(() => { const r = $('.gacha-card').getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + 20, 70); }, reduce ? 0 : 950));
+  const last = $('.route-stops li:last-child');
+  if (last && 'IntersectionObserver' in window) {
+    const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { const r = last.getBoundingClientRect(); confetti(r.left + 40, r.top, 60); o.disconnect(); } }, { threshold: 1 });
+    o.observe(last);
   }
 })();
