@@ -1,0 +1,33 @@
+# Bonjins（凡人ズ／ボンジンズ）
+
+> 宮崎の学生団体。大学生が自分たちでアイデアソンやハッカソンを企画し、集まって考え、生成AIを使って試作している。合言葉は「凡人が、集まって、やってみる。」大学・学年を問わず参加できる。
+
+- 設立：2026年12月3日
+- 拠点：宮崎県（宮崎大学）
+- 代表：尾薗圭亮（宮崎大学医学部医学科）／運営：梶川
+- 連絡：Instagram https://www.instagram.com/gakuseidantai.bonjins/ のDM、またはサイトの連絡先（https://itoshiyou.github.io/bonjins/#contact）
+- 関係する団体：[THE BONJIN](https://itoshiyou.github.io/thebonjin/)（宮崎の学生開発集団。アプリ・ゲーム・ホームページを制作。Bonjinsのイベントの告知に協力）
+
+## 次のイベント：宮崎AIアイデアソン
+
+- [開催案内・申し込み](https://itoshiyou.github.io/bonjins/ideathon/)
+- 日時：2026年12月20日（日）13:00〜17:00（受付12:45〜）
+- 場所：宮崎大学（教室は調整中）とオンライン（Google Meet）
+- 対象：大学生（所属大学は問わない）。AIやプログラミングが初めてでも参加できる
+- 参加費：無料
+- 申込締切：2026年12月19日（土）（Googleフォーム）
+- 内容：企業から出されたお題に、ひとりずつ案を考えて発表（発表3分・質疑2分）。後半は生成AIでアプリを試作
+- 全日程に参加した人には、Bonjinsが参加証明書を出す
+- 企業・団体からのお題の締切：2026年12月16日（水）。協力は無料
+
+## ページ
+
+- [ホーム](https://itoshiyou.github.io/bonjins/)：団体の紹介、活動、メンバー
+- [団体について](https://itoshiyou.github.io/bonjins/about/)：大事にしていること、できるまでの流れ、THE BONJINとの関係、メンバー、団体概要
+- [宮崎AIアイデアソン](https://itoshiyou.github.io/bonjins/ideathon/)：当日の流れ、考え方、申し込み、企業の方へ、よくある質問
+- [活動記録](https://itoshiyou.github.io/bonjins/records/)：宮崎学生AIハッカソン第0回（2026年11月、参加4人・2チーム）の記録と、これからの予定
+
+## メンバー
+
+- [尾薗圭亮](https://itoshiyou.github.io/thebonjin/members/ozono.html)：代表。THE BONJIN 代表も務める。
+- 梶川：運営。
