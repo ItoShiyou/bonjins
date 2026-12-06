@@ -5,19 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bonjins（凡人ズ）｜宮崎の学生団体</title>
   <meta name="description" content="宮崎で学生がアイデアソン、ハッカソン、AI講座を企画する団体です。">
-  <meta name="theme-color" content="#f4efe4">
+  <meta name="theme-color" content="#f8f7f1">
   <meta property="og:title" content="Bonjins（凡人ズ）｜宮崎の学生団体">
   <meta property="og:description" content="宮崎で学生がアイデアソン、ハッカソン、AI講座を企画する団体です。">
   <meta property="og:url" content="https://itoshiyou.github.io/bonjins/">
   <link rel="canonical" href="https://itoshiyou.github.io/bonjins/">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="./assets/style.css?v=5">
+  <link rel="stylesheet" href="./assets/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#content">本文へ</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="brand" href="./" aria-label="Bonjins ホーム">Bonjins<span>.</span></a>
+    <a class="brand" href="./" aria-label="Bonjins ホーム">Bonjins</a>
     <nav aria-label="メインメニュー">
       <a href="./about/">団体について</a>
       <a href="./ideathon/">開催案内</a>
@@ -27,62 +26,72 @@
   </div>
 </header>
 <main id="content">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="kicker">宮崎の学生団体 ／ Bonjins</p>
-        <h1>学生が、<br>企画から<span>。</span></h1>
-        <p>アイデアソン、ハッカソン、AI講座。<br>宮崎で、自分たちが参加したい企画を自分たちで開く。</p>
-        <a class="next-link" href="#activities">Bonjinsの活動を見る <span aria-hidden="true">↓</span></a>
+  <section class="wrap hero" id="about" aria-labelledby="home-title">
+    <div class="hero-copy">
+      <p class="hero-label">宮崎の学生団体</p>
+      <h1 id="home-title">Bonjins<span>（凡人ズ）</span></h1>
+      <p>地元の企業が抱える課題を題材に、学生が案を発表するアイデアソンや、アプリを試作するハッカソンを企画しています。</p>
+      <a class="plain" href="./about/">Bonjinsについて <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="hero-photo">
+      <img src="./assets/miyazaki-web.jpg" width="1050" height="591" alt="ヤシの木が並ぶ宮崎駅前のロータリー" fetchpriority="high">
+      <figcaption>宮崎駅前 <a href="https://commons.wikimedia.org/wiki/File:MiyazakiSta2020.jpg">写真出典</a></figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap event-notice" aria-labelledby="featured">
+    <div class="event-notice-inner">
+      <h2 class="eyebrow" id="featured">次のイベント</h2>
+      <div>
+        <h3>宮崎AIアイデアソン</h3>
+        <p><time datetime="2026-12-20T13:00:00+09:00">12月20日（日）13:00〜17:00</time></p>
+        <p>宮崎大学・オンライン <span aria-hidden="true">｜</span> 大学生対象・無料</p>
       </div>
-      <figure class="hero-photo">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Outdoor_Midcampus_Photo.jpg/1280px-Outdoor_Midcampus_Photo.jpg" width="1280" height="960" alt="緑に囲まれた宮崎大学木花キャンパスの歩道" fetchpriority="high">
-        <figcaption>宮崎大学 木花キャンパスの風景　<a href="https://commons.wikimedia.org/wiki/File:Outdoor_Midcampus_Photo.jpg">Lynn Tunt</a> ／ <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>（表示時にトリミング）</figcaption>
-      </figure>
+      <a class="button" href="./ideathon/">開催案内・申し込み <span aria-hidden="true">→</span></a>
     </div>
   </section>
-  <section class="feature band" aria-labelledby="featured">
-    <div class="wrap feature-grid">
-      <div class="dateplate"><time datetime="2026-12-20">12<span>.</span>20</time><p>日曜日　13:00–17:00</p></div>
-      <div class="feature-info"><p class="kicker">参加受付中 ／ 大学生対象・無料</p><h2 id="featured">宮崎AIアイデアソン</h2><p>宮崎の企業から募った問いに、大学生が一人ずつ案を出す。<br>後半は生成AIを使って、アプリを試作します。</p><div class="links"><a class="button" href="ideathon/">開催案内・参加方法 →</a><a class="plain" href="ideathon/#companies">企業の方へ →</a></div></div>
-    </div>
-  </section>
-  <section class="wrap section" id="activities">
-    <header class="section-head"><h2>どんな活動をする？</h2><a class="plain" href="about/">団体について →</a></header>
-    <div class="programmes">
-  <article><p class="status">12月20日開催</p><h3>アイデアソン</h3><p>地域の企業が抱える問いを聞いて、何を変えられるかを考えます。案を発表し、後半は生成AIで試作します。</p><a href="ideathon/">今回の開催案内 →</a></article>
-  <article><p class="status">次回企画を検討中</p><h3>ハッカソン</h3><p>テーマに沿って、短い時間でアプリやツールを作る会です。2026年11月に、設立前のメンバーが検証会を開きました。</p><a href="records/#hackathon">第0回の記録 →</a></article>
-  <article><p class="status">構想中</p><h3>新入生向けAI講座</h3><p>AIに質問するところから始め、自分の勉強や大学生活で使えるものを試しに一つ作ってみる。そんな講座を考えています。</p><a href="about/#programmes">今後の企画 →</a></article>
-</div>
-  </section>
-  <section class="news band" id="news">
-    <div class="wrap news-grid">
-      <div><h2>お知らせ</h2><p>開催案内、設立の経緯、検証会の記録。</p><a class="plain" href="records/">活動記録を読む →</a></div>
+
+  <div class="wrap home-columns">
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title">お知らせ</h2>
       <ul class="news-list">
-        <li><a href="https://note.com/chishikitolife/n/n4b0bad2b461f"><time datetime="2026-12-03">2026.12.03</time><div><b>学生団体を作りました！！</b><p>尾薗圭亮が、Bonjinsを立ち上げた経緯を書きました。</p></div><span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://note.com/thebonjin/n/nca6eceda72a1"><time datetime="2026-12-02">2026.12.02</time><div><b>宮崎AIアイデアソンの開催を告知しました</b><p>12月20日の企画内容と、今回試したいこと。</p></div><span aria-hidden="true">↗</span></a></li>
-        <li><a href="records/#hackathon"><time datetime="2026-11-18">2026.11.18</time><div><b>宮崎学生AIハッカソン 第0回</b><p>団体設立前の検証会。4人が、施工管理を題材にアプリを試作しました。</p></div><span aria-hidden="true">→</span></a></li>
+        <li><a href="https://note.com/chishikitolife/n/n4b0bad2b461f"><time datetime="2026-12-03">12月3日</time><span>学生団体を作りました！！</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://note.com/thebonjin/n/nca6eceda72a1"><time datetime="2026-12-02">12月2日</time><span>宮崎AIアイデアソンを開催します</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="./records/#hackathon"><time datetime="2026-11-18">11月18日</time><span>宮崎学生AIハッカソン 第0回</span><span aria-hidden="true">→</span></a></li>
       </ul>
-    </div>
-  </section>
-  <section class="wrap section founder" id="about">
-    <figure class="station"><img src="assets/miyazaki-web.jpg" width="1050" height="591" alt="ヤシの木が並ぶ宮崎駅前" loading="lazy"><figcaption>宮崎駅前　<a href="https://commons.wikimedia.org/wiki/File:MiyazakiSta2020.jpg">Wikimedia Commons</a></figcaption></figure>
-    <div><h2>イベントの裏側まで、<br>学生でやってみる。</h2><p>テーマを決める。場所を探す。企業に話を聞きに行く。予定どおりにいかなければ、当日その場で考える。参加者として企画を楽しむだけでなく、そういうところも学生のうちにやってみたいと思って、Bonjinsをつくりました。</p><p class="signature">代表　尾薗 圭亮（宮崎大学医学部医学科）</p><a class="plain" href="about/">設立の経緯と運営体制 →</a></div>
-  </section>
-  <section class="contact band" id="contact">
-  <div class="wrap">
-    <h2>Bonjinsへの連絡</h2>
-    <div class="audiences">
-      <article><h3>学生の方</h3><p>まずはイベントに参加する。次は企画する側に回る。どちらからでも大丈夫です。今後やってみたい企画があれば、Instagramで教えてください。</p><a href="https://www.instagram.com/gakuseidantai.bonjins/">Instagramで連絡 <span aria-hidden="true">↗</span></a></article>
-      <article><h3>企業・地域の方</h3><p>学生に考えてほしい問いや、一緒に開いてみたい企画があればご連絡ください。テーマが固まる前の相談も受け付けています。</p><a href="ideathon/#companies">課題提供のご案内 →</a><a href="mailto:itwoshiyou@gmail.com">メールで連絡 <span aria-hidden="true">↗</span></a></article>
-    </div>
+      <a class="plain" href="./records/">活動記録を見る <span aria-hidden="true">→</span></a>
+    </section>
+    <section id="activities" aria-labelledby="activities-title">
+      <h2 id="activities-title">活動内容</h2>
+      <dl class="activity-summary">
+        <div><dt>アイデアソン</dt><dd>企業の仕事を題材に、学生が一人ずつ案を考えて発表します。</dd></div>
+        <div><dt>ハッカソン</dt><dd>テーマを決め、チームでアプリを試作します。</dd></div>
+        <div><dt>新入生向けAI講座</dt><dd>大学での勉強にAIをどう使えるか、実際に試す講座を企画しています。</dd></div>
+      </dl>
+    </section>
   </div>
-</section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <h2 id="contact-title">お問い合わせ</h2>
+      <div>
+        <h3>学生の方</h3>
+        <p>イベントや運営への参加については、InstagramのDMでご連絡ください。</p>
+        <a class="plain" href="https://www.instagram.com/gakuseidantai.bonjins/">Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <h3>企業・地域の方</h3>
+        <p>イベントの題材や、学生と一緒に取り組みたい企画についてご相談いただけます。</p>
+        <a class="plain" href="mailto:itwoshiyou@gmail.com">メールで相談</a>
+        <a class="plain" href="./ideathon/#companies">アイデアソンの課題募集 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="footer">
   <div class="wrap">
     <div class="footer-main">
-      <div><a class="brand" href="./">Bonjins<span>.</span></a><p>学生団体 Bonjins（凡人ズ）／ 宮崎</p></div>
+      <div><a class="brand" href="./">Bonjins</a><p>学生団体 Bonjins（凡人ズ）・宮崎</p></div>
       <nav aria-label="サイトマップ">
         <a href="./about/">団体について</a><a href="./ideathon/">開催案内</a><a href="./records/">活動記録</a><a href="https://www.instagram.com/gakuseidantai.bonjins/">Instagram <span aria-hidden="true">↗</span></a><a href="https://itoshiyou.github.io/thebonjin/">THE Bonjin <span aria-hidden="true">↗</span></a>
       </nav>
