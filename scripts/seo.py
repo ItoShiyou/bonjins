@@ -7,6 +7,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORG_ID = BASE + "#org"
 EVENT_ID = BASE + "ideathon/#event"
 FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeNERRBNXYRI4dK2om5Pmw7_62T6BDBao_YyXMpZq5mkiLogw/viewform"
+# Google Search Console の所有権確認（THE BONJIN と同じアカウントのHTMLタグ）
+GSC = "7of9xj6lSGMmLwonhOyUWAXLKN84bB9Jg1A-iTrUSH8"
 INSTAGRAM = "https://www.instagram.com/gakuseidantai.bonjins/"
 
 OZONO = {"@type": "Person", "@id": TB + "members/ozono.html#person", "name": "尾薗圭亮", "alternateName": "OZONO KEITO",
@@ -87,6 +89,8 @@ for f, d in PAGES.items():
     s = setmeta(s, r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + e(d["desc"]) + '">')
     s = re.sub(r'\n<script type="application/ld\+json">.*?</script>', "", s, flags=re.S)
     s = re.sub(r'\n<link rel="(?:icon|apple-touch-icon|sitemap)"[^>]*>', "", s)
+    s = re.sub(r'\n<meta name="google-site-verification"[^>]*>', "", s)
+    s = s.replace('<meta name="theme-color"', '<meta name="google-site-verification" content="' + GSC + '">\n<meta name="theme-color"', 1)
     pre = "../" if "/" in f else "./"
     s = s.replace('<meta name="theme-color"',
         f'<link rel="icon" href="{pre}assets/favicon-32.png" sizes="32x32" type="image/png">\n<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">\n<meta name="theme-color"', 1)
