@@ -1,125 +1,287 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>宮崎AIアイデアソン 12月20日｜Bonjins</title>
-  <meta name="description" content="12月20日開催。企業の問いに大学生が案を出し、生成AIでアプリを試作します。">
-  <meta name="theme-color" content="#f3ecdf">
-  <meta property="og:title" content="宮崎AIアイデアソン 12月20日｜Bonjins">
-  <meta property="og:description" content="12月20日開催。企業の問いに大学生が案を出し、生成AIでアプリを試作します。">
-  <meta property="og:url" content="https://itoshiyou.github.io/bonjins/ideathon/">
-  <link rel="canonical" href="https://itoshiyou.github.io/bonjins/ideathon/">
-  <link rel="stylesheet" href="../assets/style.css?v=7">
-  <script src="../assets/motion.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宮崎AIアイデアソン 12月20日｜Bonjins</title>
+<meta name="description" content="12月20日（日）13:00〜17:00、宮崎大学とオンラインで開催。企業のお題にひとりずつ案を出して発表し、後半は生成AIでアプリを試作します。大学生対象・参加無料。">
+<meta name="theme-color" content="#3a2e24">
+<meta property="og:title" content="宮崎AIアイデアソン 12月20日｜Bonjins">
+<meta property="og:description" content="企業のお題に、大学生が案を出す。後半はAIでアプリを作る。参加無料。">
+<meta property="og:url" content="https://itoshiyou.github.io/bonjins/ideathon/">
+<meta property="og:image" content="https://itoshiyou.github.io/bonjins/assets/photos/aoshima.webp">
+<link rel="canonical" href="https://itoshiyou.github.io/bonjins/ideathon/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Klee+One:wght@600&family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=8">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/motion.js?v=8" defer></script>
 </head>
-<body>
+<body class="on-dark">
 <a class="skip" href="#content">本文へ</a>
-<header class="mast">
-  <div class="wrap mast-inner">
-    <a class="brand" href="../" aria-label="Bonjins ホーム">Bonjins</a>
-    <nav aria-label="メインメニュー">
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="../" aria-label="Bonjins ホーム">BONJINS<small>凡人ズ</small></a>
+    <nav class="gnav" aria-label="メインメニュー">
       <a href="../about/">団体について</a>
-      <a href="../ideathon/" aria-current="page">開催案内</a>
+      <a href="../ideathon/" aria-current="page">12/20 アイデアソン</a>
       <a href="../records/">活動記録</a>
       <a href="../#contact">連絡先</a>
+      <a class="nav-cta" href="#join">参加する</a>
     </nav>
   </div>
 </header>
+
 <main id="content">
-  <div class="wrap">
-    <header class="page-intro">
+  <figure class="event-head">
+    <img src="../assets/photos/aoshima.webp" width="1680" height="934" alt="" fetchpriority="high">
+    <div class="wrap">
+      <span class="label">Miyazaki AI Ideathon — 2026.12.20 SUN</span>
       <h1>宮崎AIアイデアソン</h1>
-      <p>宮崎の企業から募った課題で、一人ずつ案を発表。後半は生成AIでアプリを試作します。</p>
+      <p class="lead">宮崎の企業から出たお題に、ひとりずつ案を考えて3分で発表。後半は、その案をAIと一緒にアプリにしてみます。</p>
       <div class="event-facts">
-        <p><time datetime="2026-12-20T13:00:00+09:00">2026年12月20日（日）13:00〜17:00</time></p>
-        <p>宮崎大学・Google Meet ／ 大学生対象・参加無料</p>
-        <div class="action-links">
-          <a class="button" href="#students">学生の参加申し込み <span aria-hidden="true">↓</span></a>
-          <a class="plain" href="#companies">企業の方へ <span aria-hidden="true">↓</span></a>
-        </div>
+        <span><b>日時</b>12月20日（日）13:00〜17:00</span>
+        <span><b>場所</b>宮崎大学（教室は調整中）／ Google Meet</span>
+        <span><b>対象</b>大学生</span>
+        <span><b>参加費</b>無料</span>
       </div>
-    </header>
+      <div class="actions">
+        <a class="btn" href="#join">参加を申し込む <span aria-hidden="true">↓</span></a>
+        <a class="btn ghost" href="#companies">企業の方へ</a>
+      </div>
+    </div>
+    <span class="stamp" aria-hidden="true">申込<br>12/19まで</span>
+    <figcaption>青島 — 松岡明芳 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+  </figure>
 
-    <nav class="subnav" aria-label="開催案内の目次">
-      <a href="#programme">当日の流れ</a>
-      <a href="#workshop">アプリ制作</a>
-      <a href="#students">参加方法</a>
-      <a href="#companies">企業の課題募集</a>
+  <nav class="subnav" aria-label="このページの目次">
+    <div class="wrap">
+      <a href="#flow">当日の流れ</a>
+      <a href="#think">考え方</a>
+      <a href="#build">アプリづくり</a>
+      <a href="#join">参加方法</a>
+      <a href="#companies">企業の方へ</a>
       <a href="#faq">よくある質問</a>
-    </nav>
+    </div>
+  </nav>
 
-    <section class="section split" data-reveal id="programme">
-      <h2>当日の流れ</h2>
-      <div class="prose">
-        <p>全員が同じ課題に取り組みます。発表3分・質疑2分が目安です。採点や順位づけはありません。</p>
-        <ol class="schedule">
-          <li><time datetime="12:45">12:45</time><div><h3>受付</h3><p>会場とオンラインで受付を始めます。</p></div></li>
-          <li><time datetime="13:00">13:00</time><div><h3>開会・課題紹介</h3><p>課題について各自で調べ、発表用のスライドを作ります。</p></div></li>
-          <li><time datetime="14:35">14:35</time><div><h3>発表・質疑</h3><p>参加者や企業と意見を交わします。</p></div></li>
-          <li><time datetime="15:30">15:30</time><div><h3>アプリ制作</h3><p>運営の実演を見てから、各自で試作を始めます。</p></div></li>
-          <li><time datetime="16:40">16:40</time><div><h3>試作品の共有</h3><p>できたところまでを見せ合い、17:00に終了します。</p></div></li>
+  <!-- 当日の流れ：時間の帯 -->
+  <section class="block" id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-title rv">
+        <span class="label">Timetable</span>
+        <h2 id="flow-title">4時間の流れ</h2>
+        <p>前半は「考えて話す」、後半は「作ってみる」。帯の長さが、そのまま時間の長さです。押すと中身が出ます。</p>
+      </div>
+      <div class="timebar rv">
+        <div class="timebar-phases" aria-hidden="true">
+          <span style="flex:15"></span>
+          <span style="flex:140">前半：お題に案を出して、発表する</span>
+          <span style="flex:15"></span>
+          <span style="flex:85">後半：AIでアプリをつくる</span>
+          <span style="flex:5"></span>
+        </div>
+        <div class="timebar-track" role="group" aria-label="当日のタイムテーブル">
+          <button type="button" style="flex:15;--seg:#e5d7bf" data-time="12:45" data-min="15" data-title="受付" data-text="会場とオンラインで受付を始めます。Meetの人は、カメラとマイクを確かめておいてください。"><span>受付</span></button>
+          <button type="button" style="flex:20;--seg:#f2b38f" data-start="1" data-time="13:00" data-min="20" data-title="開会・お題の発表" data-text="Bonjinsの紹介と、AIの使い方の話。そのあと自己紹介をして、全員共通のお題を発表します。"><span>開会<br>お題</span></button>
+          <button type="button" style="flex:65;--seg:#f7e49a" data-time="13:20" data-min="65" data-title="ひとりで考える" data-text="お題について調べて、案を考えて、スライドを作ります。AIに調べものや壁打ちを手伝ってもらってOK。困ったら運営に声をかけてください。"><span>ひとりで考える・スライドづくり</span></button>
+          <button type="button" style="flex:10;--seg:#faf6ee" data-time="14:25" data-min="10" data-title="休憩" data-text="ひと息。飲み物は各自で用意してください。"><span>休憩</span></button>
+          <button type="button" style="flex:50;--seg:#d9531e;color:#faf6ee" data-time="14:35" data-min="50" data-title="発表・質疑" data-text="ひとり3分で発表、2分で質疑。点数や順位はつけません。運営や参加者、来ていただいた企業の方から感想をもらいます。"><span>発表・質疑</span></button>
+          <button type="button" style="flex:5;--seg:#faf6ee" data-time="15:25" data-min="5" data-title="切りかえ" data-text="後半の準備。ブラウザを開いておいてください。"><span></span></button>
+          <button type="button" style="flex:15;--seg:#c9dbe0" data-time="15:30" data-min="15" data-title="アプリづくりの実演" data-text="運営がAIに話しかけながら、実際にアプリを作ってみせます。"><span>実演</span></button>
+          <button type="button" style="flex:55;--seg:#6d8fa3;color:#faf6ee" data-time="15:45" data-min="55" data-title="自分で作ってみる" data-text="前半で考えた案を、AIに頼んで動く形にします。別の作りたいものがあれば、そちらでも大丈夫です。"><span>自分で作ってみる</span></button>
+          <button type="button" style="flex:15;--seg:#d6dfb5" data-time="16:40" data-min="15" data-title="見せ合い" data-text="完成していなくてOK。できたところまでを見せ合います。"><span>見せ合い</span></button>
+          <button type="button" style="flex:5;--seg:#3a2e24;color:#faf6ee" data-time="16:55" data-min="5" data-title="閉会" data-text="アンケートと、次のイベントのお知らせ。17:00に終わります。時間がある人は少し残って話していきましょう。"><span></span></button>
+        </div>
+        <div class="timebar-scale" aria-hidden="true"><span>12:45</span><span>14:00</span><span>15:00</span><span>16:00</span><span>17:00</span></div>
+        <div class="timebar-detail" aria-live="polite"></div>
+        <p class="fine" style="margin-top:12px">時刻は目安です。参加人数が多いときは、発表のやり方を当日に調整します。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 考え方 -->
+  <section class="block tint" id="think" aria-labelledby="think-title">
+    <div class="wrap">
+      <div class="sec-title rv">
+        <span class="label">How To Think</span>
+        <h2 id="think-title">案は、この順番で考えるとまとまる。</h2>
+        <p>はじめての人でも迷わないように、当日はこの6段で進めます。</p>
+      </div>
+      <ol class="steps">
+        <li class="rv"><span class="dot">1</span><h3>お題を読む</h3><p>誰が、何に困っている？</p></li>
+        <li class="rv"><span class="dot">2</span><h3>調べる</h3><p>AIや検索で、背景と数字を集める</p></li>
+        <li class="rv"><span class="dot">3</span><h3>本当の原因</h3><p>表に見えている困りごとの奥</p></li>
+        <li class="rv"><span class="dot">4</span><h3>解決策</h3><p>まず数を出して、ひとつ選ぶ</p></li>
+        <li class="rv"><span class="dot">5</span><h3>確かめる</h3><p>本当に使われる？ お金と手間は？</p></li>
+        <li class="rv"><span class="dot">6</span><h3>発表</h3><p>3分で、自分の言葉で</p></li>
+      </ol>
+
+      <div class="two" style="margin-top:72px">
+        <div class="rv">
+          <h3 style="font-size:20px">スライドは5枚で十分</h3>
+          <p class="fine" style="margin-top:8px">見た目より中身。AIが作った部分は、自分で読んで確かめてから使います。</p>
+          <div class="pitch">
+            <svg viewBox="0 0 110 110" aria-hidden="true">
+              <circle cx="55" cy="55" r="48" fill="#faf6ee" stroke="#3a2e24" stroke-width="2"/>
+              <path d="M55 55 L55 7 A48 48 0 1 1 26.8 93.8 Z" fill="#d9531e" stroke="#3a2e24" stroke-width="2"/>
+              <path d="M55 55 L26.8 93.8 A48 48 0 0 1 55 7 Z" fill="#f7e49a" stroke="#3a2e24" stroke-width="2"/>
+              <circle cx="55" cy="55" r="4" fill="#3a2e24"/>
+            </svg>
+            <ul class="pitch-legend">
+              <li style="--c:#d9531e">発表 3分</li>
+              <li style="--c:#f7e49a">質疑 2分</li>
+              <li style="--c:transparent;border:0" class="fine">ひとり5分で回します</li>
+            </ul>
+          </div>
+        </div>
+        <ol class="slides rv" aria-label="スライド5枚の構成">
+          <li><i>1</i><b>タイトル</b><span class="bars"><span></span><span></span></span></li>
+          <li><i>2</i><b>課題</b><span class="bars"><span></span><span></span></span></li>
+          <li><i>3</i><b>解決策</b><span class="bars"><span></span><span></span></span></li>
+          <li><i>4</i><b>実現方法</b><span class="bars"><span></span><span></span></span></li>
+          <li><i>5</i><b>期待効果</b><span class="bars"><span></span><span></span></span></li>
         </ol>
-        <p class="fine">時刻は目安です。発表の形式は、参加人数に応じて調整します。</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section split" data-reveal id="workshop">
-      <h2>アプリ制作</h2>
-      <div class="prose">
-        <p>生成AIに作りたい画面を伝え、動かしながら調整します。前半で発表した案でも、持ち込んだ案でも試せます。</p>
-        <p>プログラミング経験は問いません。</p>
+  <!-- アプリづくり -->
+  <section class="block" id="build" aria-labelledby="build-title">
+    <div class="wrap">
+      <div class="sec-title rv">
+        <span class="label">Build With AI</span>
+        <h2 id="build-title">コードが書けなくても、アプリは作れる。</h2>
+        <p>後半の55分は、AIに「こういう画面がほしい」と伝えて、ブラウザで動くものを作ります。プログラミングの経験は問いません。</p>
       </div>
-    </section>
-
-    <section class="section split" data-reveal id="students">
-      <h2>学生の参加方法</h2>
-      <div class="prose">
-        <p>対象は大学生です。大学・学部・学年やAIの経験は問いません。</p>
-        <dl class="specs">
-          <div><dt>対面</dt><dd>宮崎大学（会場調整中）</dd></div>
-          <div><dt>オンライン</dt><dd>Google Meet</dd></div>
-          <div><dt>参加費</dt><dd>無料</dd></div>
-          <div><dt>持ち物</dt><dd>原則ノートパソコン</dd></div>
-          <div><dt>申込締切</dt><dd><time datetime="2026-12-19">12月19日（土）</time></dd></div>
-        </dl>
-        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSeNERRBNXYRI4dK2om5Pmw7_62T6BDBao_YyXMpZq5mkiLogw/viewform">学生の申し込みフォーム <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="section split" data-reveal id="companies">
-      <h2>企業の方へ</h2>
-      <div class="prose">
-        <p>学生の意見を聞いてみたい課題を、公開できる範囲でお寄せください。たとえば「地元の大学生に自社の仕事を知ってもらうには？」などです。</p>
-        <p>課題の書き方はメールで相談できます。当日は発表を聞いていただけます。</p>
-        <p><strong>課題提出の締切は<time datetime="2026-12-16">12月16日（水）</time>です。</strong></p>
-        <div class="action-links">
-          <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfBslRZ5Ll0sN-joDMQRsBXekAoe8hGyigLrAOBJAhvP07aDQ/viewform?usp=send_form">企業の課題提出フォーム <span aria-hidden="true">↗</span></a>
-          <a class="plain" href="mailto:itwoshiyou@gmail.com">メールで相談</a>
+      <div class="build rv">
+        <div class="build-box">
+          <span class="en">01 — Ask</span>
+          <h3>AIに頼む</h3>
+          <div class="chat">
+            <span class="me">宮崎駅のバスの時刻を、大きい字で出すページを作って</span>
+            <span>できました。表示してみます。</span>
+          </div>
+        </div>
+        <div class="build-arrow" aria-hidden="true">
+          <svg viewBox="0 0 60 26" fill="none" stroke="#d9531e" stroke-width="2" stroke-linecap="round"><path d="M2 14 C 18 6 36 20 54 12 M46 6 L55 12 L47 19"/></svg>
+        </div>
+        <div class="build-box">
+          <span class="en">02 — Try</span>
+          <h3>動かしてみる</h3>
+          <div class="phone" aria-hidden="true"><i></i><b>宮崎駅 → 宮崎大学</b><span></span><span></span><span></span><u>次のバス 14:05</u></div>
+        </div>
+        <div class="build-arrow" aria-hidden="true">
+          <svg viewBox="0 0 60 26" fill="none" stroke="#d9531e" stroke-width="2" stroke-linecap="round"><path d="M2 14 C 18 6 36 20 54 12 M46 6 L55 12 L47 19"/></svg>
+        </div>
+        <div class="build-box">
+          <span class="en">03 — Fix</span>
+          <h3>直してもらう</h3>
+          <div class="chat">
+            <span class="me">ボタンをもっと押しやすく。色は宮崎っぽく</span>
+            <span>直しました。</span>
+            <span class="me">いいね！</span>
+          </div>
         </div>
       </div>
-    </section>
+      <p class="loop-note note-hand rv">↻ これを、時間いっぱいくり返します（画面の例はイメージです）</p>
+    </div>
+  </section>
 
-    <section class="section split" data-reveal id="faq">
-      <h2>よくある質問</h2>
-      <div class="faq">
-        <details><summary>一人で参加できますか？</summary><p>はい。今回は原則として、一人ずつ案を考えて発表します。</p></details>
-        <details><summary>オンラインでも参加できますか？</summary><p>はい。Google Meetで参加できます。申し込みフォームに連絡用のメールアドレスを入力してください。</p></details>
-        <details><summary>参加証明書はありますか？</summary><p>対面・オンラインともに、全体に参加した方へBonjinsの参加証明書を発行します。</p></details>
+  <!-- 参加方法 -->
+  <section class="block tint" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="two">
+        <div class="sec-title rv">
+          <span class="label">Join</span>
+          <h2 id="join-title">学生の参加方法</h2>
+          <p>大学・学部・学年、AIを使ったことがあるかどうかは問いません。ひとりで申し込んで大丈夫です。</p>
+          <div class="actions">
+            <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeNERRBNXYRI4dK2om5Pmw7_62T6BDBao_YyXMpZq5mkiLogw/viewform">申し込みフォーム <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="note-hand" style="margin-top:14px">締切は 12月19日（土）！</p>
+        </div>
+        <div class="rv">
+          <dl class="specs">
+            <div><dt>日時</dt><dd>2026年12月20日（日）13:00〜17:00（受付 12:45〜）</dd></div>
+            <div><dt>対面</dt><dd>宮崎大学（教室が決まり次第、ここに書きます）</dd></div>
+            <div><dt>オンライン</dt><dd>Google Meet（フォームのメールアドレスに案内を送ります）</dd></div>
+            <div><dt>参加費</dt><dd><b>無料</b></dd></div>
+            <div><dt>申込締切</dt><dd><b>12月19日（土）</b></dd></div>
+            <div><dt>もらえるもの</dt><dd>Bonjinsの参加証明書（最初から最後まで参加した方）</dd></div>
+          </dl>
+          <h3 style="font-size:18px;margin-top:40px">持ちもの</h3>
+          <ul class="bring">
+            <li><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#3a2e24" stroke-width="1.8" stroke-linejoin="round"><rect x="7" y="8" width="20" height="14" rx="2" fill="#c9dbe0"/><path d="M3 26 L31 26 L28 22 L6 22 Z" fill="#faf6ee"/></svg>ノートパソコン（原則）</li>
+            <li><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#3a2e24" stroke-width="1.8" stroke-linejoin="round"><path d="M10 6 L24 6 L24 30 L10 30 Z" fill="#faf6ee"/><path d="M14 10 L20 10 M17 25 L17 26" stroke-linecap="round"/><path d="M13 30 L13 33 M21 30 L21 33" stroke-linecap="round"/></svg>充電器</li>
+            <li><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#3a2e24" stroke-width="1.8" stroke-linejoin="round"><path d="M10 10 L24 10 L22 30 L12 30 Z" fill="#f2b38f"/><path d="M8 10 L26 10 M18 10 L21 3" stroke-linecap="round"/></svg>飲み物</li>
+            <li><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="#3a2e24" stroke-width="1.8" stroke-linejoin="round"><path d="M17 5 C 9 5 6 11 6 15 C 6 21 11 24 12 28 L22 28 C 23 24 28 21 28 15 C 28 11 25 5 17 5 Z" fill="#f7e49a"/><path d="M13 31 L21 31" stroke-linecap="round"/></svg>ちょっとの好奇心</li>
+          </ul>
+        </div>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
+
+  <!-- 企業の方へ -->
+  <section class="block" id="companies" aria-labelledby="co-title">
+    <div class="wrap">
+      <div class="sec-title rv">
+        <span class="label">For Companies</span>
+        <h2 id="co-title">企業のみなさん、お題をください。</h2>
+        <p>学生の意見を聞いてみたいテーマを、公開できる範囲でお寄せください。たとえば「地元の大学生に、うちの仕事を知ってもらうには？」のようなものです。書き方はメールで相談できます。</p>
+      </div>
+      <ol class="flow">
+        <li class="rv"><time datetime="2026-12-16">〜12.16</time><h3>お題を送る</h3><p>フォームかメールで。秘密の情報や個人情報は書かないでください。</p></li>
+        <li class="rv"><span class="when">締切後</span><h3>お題をひとつ選ぶ</h3><p>いただいた中から、当日の共通のお題を運営が選びます。</p></li>
+        <li class="rv"><time datetime="2026-12-20">12.20</time><h3>学生が考えて発表</h3><p>当日の見学・講評は任意です。オンラインでも聞けます。</p></li>
+        <li class="rv"><span class="when">After</span><h3>資料をお渡し</h3><p>発表した学生が同意した資料と、開催の概要を共有します。</p></li>
+      </ol>
+      <div class="actions rv">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfBslRZ5Ll0sN-joDMQRsBXekAoe8hGyigLrAOBJAhvP07aDQ/viewform?usp=send_form">お題の提出フォーム <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="mailto:itwoshiyou@gmail.com">メールで相談する</a>
+      </div>
+      <p class="fine rv" style="margin-top:16px">お題の締切は12月16日（水）。協力は無料です。完成したアプリや事業計画の納品をお約束するものではありません。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block tint" id="faq" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <div class="sec-title rv">
+        <span class="label">FAQ</span>
+        <h2 id="faq-title">よくある質問</h2>
+      </div>
+      <div class="faq rv" style="margin-top:32px">
+        <details><summary><span>ひとりで参加して大丈夫ですか？</span></summary><p>大丈夫です。今回は基本的にひとりずつ案を考えて発表します。</p></details>
+        <details><summary><span>AIもプログラミングも、ほぼ触ったことがありません。</span></summary><p>それを前提に組んでいます。使うツールは当日みんなで同じものを使い、最初に運営が実演します。</p></details>
+        <details><summary><span>オンラインでも参加できますか？</span></summary><p>できます。Google Meetで参加できます。フォームに入力したメールアドレスに案内を送ります。</p></details>
+        <details><summary><span>宮崎大学の学生じゃなくても行けますか？</span></summary><p>行けます。大学生なら、所属の大学は問いません。</p></details>
+        <details><summary><span>参加証明書はもらえますか？</span></summary><p>最初から最後まで参加した方に、Bonjinsの参加証明書を出します。対面もオンラインも同じです。大学が発行するものではありません。</p></details>
+        <details><summary><span>作ったアプリや案は誰のものになりますか？</span></summary><p>作った本人のものです。企業に共有するのは、本人が同意した範囲だけです。</p></details>
+        <details><summary><span>写真は撮りますか？</span></summary><p>記録とSNS用に撮影しますが、公開するのは同意してくれた人だけです。映りたくない人はその場で言ってください。</p></details>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer">
+
+<footer class="site-foot">
   <div class="wrap">
-    <div class="footer-main">
-      <div><a class="brand" href="../">Bonjins</a></div>
-      <nav aria-label="サイトマップ">
-        <a href="../about/">団体について</a><a href="../ideathon/">開催案内</a><a href="../records/">活動記録</a><a href="https://www.instagram.com/gakuseidantai.bonjins/">Instagram <span aria-hidden="true">↗</span></a><a href="https://itoshiyou.github.io/thebonjin/">THE Bonjin <span aria-hidden="true">↗</span></a>
+    <div class="foot-grid">
+      <div>
+        <p class="foot-logo">BONJINS</p>
+        <p>主催：学生団体 Bonjins（凡人ズ）</p>
+      </div>
+      <nav class="foot-nav" aria-label="サイトマップ">
+        <a href="../">ホーム</a><a href="../about/">団体について</a><a href="../records/">活動記録</a><a href="https://www.instagram.com/gakuseidantai.bonjins/">Instagram ↗</a><a href="https://itoshiyou.github.io/thebonjin/">THE Bonjin ↗</a>
       </nav>
     </div>
-    <p class="footer-end">© 2026 Bonjins</p>
+    <div class="colophon">
+      <span>© 2026 Bonjins</span>
+      <span>写真：青島 — 松岡明芳（<a href="https://commons.wikimedia.org/wiki/File:2021-01-07_Aoshima_Island_(Miyazaki)Aerial_photography青島_(宮崎県)DJI_0246_(2)空撮.jpg">原典</a>・CC BY-SA 4.0・縮小して使用）</span>
+    </div>
   </div>
+  <a class="hog" href="../about/#people" aria-label="代表のプロフィールへ"><img src="../assets/ozono-hedgehog.jpg" alt="" width="74" height="74" loading="lazy"><span>待ってます。</span></a>
 </footer>
 </body>
 </html>
