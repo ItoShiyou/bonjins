@@ -5,8 +5,6 @@ BASE = "https://itoshiyou.github.io/bonjins/"
 TB = "https://itoshiyou.github.io/thebonjin/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORG_ID = BASE + "#org"
-EVENT_ID = BASE + "ideathon/#event"
-FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeNERRBNXYRI4dK2om5Pmw7_62T6BDBao_YyXMpZq5mkiLogw/viewform"
 # Google Search Console の所有権確認（THE BONJIN と同じアカウントのHTMLタグ）
 GSC = "7of9xj6lSGMmLwonhOyUWAXLKN84bB9Jg1A-iTrUSH8"
 INSTAGRAM = "https://www.instagram.com/gakuseidantai.bonjins/"
@@ -19,8 +17,8 @@ OZONO = {"@type": "Person", "@id": TB + "members/ozono.html#person", "name": "�
   "sameAs": ["https://x.com/itoushiyou", "https://www.instagram.com/keito_ozono/", "https://github.com/itoshiyou", "https://note.com/kohs2021"]}
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Bonjins", "alternateName": ["凡人ズ", "ボンジンズ", "学生団体 Bonjins"],
   "url": BASE, "logo": BASE + "assets/icon-512.png", "image": BASE + "assets/og-default.jpg",
-  "slogan": "凡人が、集まって、やってみる。",
-  "description": "宮崎の学生団体。大学生が自分たちでアイデアソンやハッカソンを企画し、集まって考え、生成AIを使って試作している。大学・学年を問わず参加できる。",
+  "slogan": "宮崎から世界へ",
+  "description": "宮崎の大学生が大学の枠を越えて集まり、身近な課題について議論するインカレサークル。アイデアソンを起点に、地域への提案や事業化にもつなげていきます。",
   "foundingDate": "2026-12-03", "founder": {"@id": OZONO["@id"]}, "member": [{"@id": OZONO["@id"]}, {"@type": "Person", "name": "梶川"}],
   "address": {"@type": "PostalAddress", "addressRegion": "宮崎県", "addressCountry": "JP"},
   "areaServed": {"@type": "AdministrativeArea", "name": "宮崎県"},
@@ -29,34 +27,22 @@ ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Bonjins", "alternateName
   "sameAs": [INSTAGRAM], "parentOrganization": None}
 ORG.pop("parentOrganization")
 WEBSITE = {"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": "Bonjins（凡人ズ）", "inLanguage": "ja", "publisher": {"@id": ORG_ID}}
-EVENT = {"@type": "Event", "@id": EVENT_ID, "name": "宮崎AIアイデアソン",
-  "description": "大学生が企業から出されたお題にひとりずつ案を考えて発表し、後半は生成AIを使ってアプリを試作するイベント。初心者向け、参加無料。",
-  "startDate": "2026-12-20T13:00:00+09:00", "endDate": "2026-12-20T17:00:00+09:00",
-  "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
-  "location": [{"@type": "Place", "name": "宮崎大学", "address": {"@type": "PostalAddress", "addressLocality": "宮崎市", "addressRegion": "宮崎県", "addressCountry": "JP"}},
-               {"@type": "VirtualLocation", "name": "Google Meet", "url": BASE + "ideathon/"}],
-  "image": [BASE + "assets/og-ideathon.jpg"], "isAccessibleForFree": True, "inLanguage": "ja",
-  "organizer": {"@id": ORG_ID}, "url": BASE + "ideathon/",
-  "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": "大学生（所属大学は問わない）"},
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "availability": "https://schema.org/InStock",
-             "url": FORM, "validThrough": "2026-12-19T23:59:00+09:00"}}
-
 PAGES = {
  "index.html": dict(path="", crumb=None,
    title="Bonjins（凡人ズ）｜宮崎の学生団体 — アイデアソン・ハッカソンを学生が企画",
-   desc="宮崎の学生団体Bonjins（凡人ズ）。大学生が自分たちでアイデアソンやハッカソンを企画し、集まって考え、生成AIで試作しています。2026年12月20日（日）に宮崎AIアイデアソンを開催（宮崎大学＋オンライン・参加無料）。",
-   graph=[ORG, WEBSITE, OZONO, EVENT]),
+   desc="宮崎の大学生が大学の枠を越えて集まり、身近な課題について議論するインカレサークル。アイデアソンを起点に、地域への提案や事業化にもつなげていきます。",
+   graph=[ORG, WEBSITE, OZONO]),
  "about/index.html": dict(path="about/", crumb="団体について",
    title="団体について｜Bonjins（凡人ズ）宮崎の学生団体",
    desc="宮崎の学生団体Bonjins（凡人ズ）について。大事にしていること、できるまでの流れ、学生開発集団THE BONJINとの関係、メンバー、団体概要。",
    graph=[ORG, OZONO], type="AboutPage"),
  "ideathon/index.html": dict(path="ideathon/", crumb="宮崎AIアイデアソン",
-   title="宮崎AIアイデアソン 2026年12月20日（日）｜大学生・参加無料・宮崎大学＋オンライン — Bonjins",
-   desc="2026年12月20日（日）13:00〜17:00、宮崎大学とオンライン（Google Meet）で開催。企業のお題にひとりずつ案を出して発表し、後半は生成AIでアプリを試作します。大学生なら誰でも参加無料、申込は12月19日まで。",
-   graph=[EVENT, ORG]),
+   title="第1回 宮崎AIアイデアソン｜2026年12月20日の活動記録 — Bonjins",
+   desc="2026年12月20日の第1回宮崎AIアイデアソン。学生が宮崎で働くことをテーマに意見を持ち寄り、大学の枠を越えて活動する方針を決めました。",
+   graph=[ORG]),
  "records/index.html": dict(path="records/", crumb="活動記録",
    title="活動記録｜Bonjins（凡人ズ）— 宮崎学生AIハッカソン第0回からアイデアソンまで",
-   desc="Bonjins（凡人ズ）のこれまでとこれから。4人で開いた宮崎学生AIハッカソン第0回の記録と、2026年12月20日の宮崎AIアイデアソンまでの予定。",
+   desc="第1回宮崎AIアイデアソンから始まるインカレとしての活動と、宮崎学生AIハッカソン第0回の記録。",
    graph=[ORG]),
 }
 
@@ -76,8 +62,8 @@ for f, d in PAGES.items():
     url = BASE + d["path"]
     graph = list(d["graph"])
     graph.append({"@type": d.get("type", "WebPage"), "@id": url + "#webpage", "url": url, "name": d["title"], "description": d["desc"],
-                  "inLanguage": "ja", "isPartOf": {"@id": BASE + "#website"}, "about": {"@id": EVENT_ID if "ideathon" in f else ORG_ID},
-                  "primaryImageOfPage": BASE + ("assets/og-ideathon.jpg" if "ideathon" in f else "assets/og-default.jpg")})
+                  "inLanguage": "ja", "isPartOf": {"@id": BASE + "#website"}, "about": {"@id": ORG_ID},
+                  "primaryImageOfPage": BASE + "assets/og-default.jpg"})
     if d["crumb"]:
         graph.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Bonjins", "item": BASE},
@@ -113,24 +99,17 @@ pri = {"": "1.0", "ideathon/": "0.9", "about/": "0.8", "records/": "0.6"}
 - 連絡：Instagram {INSTAGRAM} のDM、またはサイトの連絡先（{BASE}#contact）
 - 関係する団体：[THE BONJIN]({TB})（宮崎の学生開発集団。アプリ・ゲーム・ホームページを制作。Bonjinsのイベントの告知に協力）
 
-## 次のイベント：宮崎AIアイデアソン
+## 活動と今後の方針
 
-- [開催案内・申し込み]({BASE}ideathon/)
-- 日時：2026年12月20日（日）13:00〜17:00（受付12:45〜）
-- 場所：宮崎大学（教室は調整中）とオンライン（Google Meet）
-- 対象：大学生（所属大学は問わない）。AIやプログラミングが初めてでも参加できる
-- 参加費：無料
-- 申込締切：2026年12月19日（土）（Googleフォーム）
-- 内容：企業から出されたお題に、ひとりずつ案を考えて発表（発表3分・質疑2分）。後半は生成AIでアプリを試作
-- 全日程に参加した人には、Bonjinsが参加証明書を出す
-- 企業・団体からのお題の締切：2026年12月16日（水）。協力は無料
+- [第1回 宮崎AIアイデアソン]({BASE}records/#ideathon)：2026年12月20日。お題は「学生が宮崎で働くことを選択肢に入れるには？」
+- 県内大学生の交流を軸に、宮崎県・宮崎市への提案や事業化を目指す。次回の日程は未発表。
 
 ## ページ
 
 - [ホーム]({BASE})：団体の紹介、活動、メンバー
 - [団体について]({BASE}about/)：大事にしていること、できるまでの流れ、THE BONJINとの関係、メンバー、団体概要
-- [宮崎AIアイデアソン]({BASE}ideathon/)：当日の流れ、考え方、申し込み、企業の方へ、よくある質問
-- [活動記録]({BASE}records/)：宮崎学生AIハッカソン第0回（2026年11月、参加4人・2チーム）の記録と、これからの予定
+- [宮崎AIアイデアソン]({BASE}ideathon/)：第1回のお題、考え方、試作の案内
+- [活動記録]({BASE}records/)：宮崎学生AIハッカソン第0回（2026年11月、参加4人・2チーム）および第1回宮崎AIアイデアソンの記録
 
 ## メンバー
 
