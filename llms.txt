@@ -3,7 +3,7 @@
 > 宮崎の学生団体。大学生が自分たちでアイデアソンやハッカソンを企画し、集まって考え、生成AIを使って試作している。合言葉は「宮崎から世界へ」。大学・学年を問わず参加できる。
 
 - 設立：2026年12月3日
-- 拠点：宮崎県（宮崎大学）
+- 活動地域：宮崎県
 - 代表：尾薗圭亮（宮崎大学医学部医学科）／運営：梶川
 - 連絡：Instagram https://www.instagram.com/gakuseidantai.bonjins/ のDM、またはサイトの連絡先（https://itoshiyou.github.io/bonjins/#contact）
 - 関係する団体：[THE BONJIN](https://itoshiyou.github.io/thebonjin/)（宮崎の学生開発集団。アプリ・ゲーム・ホームページを制作。Bonjinsのイベントの告知に協力）
